@@ -1,0 +1,29 @@
+{
+ "case_id": "compressible__sonicFoam__RAS__prism",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 6636,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 9.414658203022555,
+ "default_p_solve_s": 0.81449,
+ "p_solve_share": 0.08674014909478169,
+ "asymmetric": true,
+ "smoothers": [
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": null,
+  "FDIC": null,
+  "symGaussSeidel": 0.9996746430281525,
+  "shipped": 0.4757762526243416
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.0690408268221654,
+ "keep_functions": false,
+ "status": "campaign"
+}

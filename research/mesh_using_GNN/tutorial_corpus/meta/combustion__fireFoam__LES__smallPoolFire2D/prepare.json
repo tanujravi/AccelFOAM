@@ -1,0 +1,59 @@
+{
+ "tutorial": "combustion/fireFoam/LES/smallPoolFire2D",
+ "case_id": "combustion__fireFoam__LES__smallPoolFire2D",
+ "application": "fireFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.19244701298885047,
+  "steps": [
+   "blockMesh",
+   "createPatch",
+   "fireFoam",
+   "topoSet"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_combustion__fireFoam__LES__smallPoolFire2D/fireFoam"
+ },
+ "regions": [],
+ "n_cells": 22500,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-6",
+   "relTol": "0.05",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 3.0,
+  "startTime": 0.0,
+  "endTime": 3.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

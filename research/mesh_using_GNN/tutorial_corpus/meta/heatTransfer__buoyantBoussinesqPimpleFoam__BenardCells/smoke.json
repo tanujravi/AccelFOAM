@@ -1,0 +1,31 @@
+{
+ "case_id": "heatTransfer__buoyantBoussinesqPimpleFoam__BenardCells",
+ "criterion": "endTime",
+ "default_smoother": "DIC",
+ "n_procs": 1,
+ "n_cells": 900,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 1.3348338340874761,
+ "default_p_solve_s": 0.37486,
+ "p_solve_share": 0.2883538461538462,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "FDIC": 1.0765005602091446,
+  "symGaussSeidel": 1.782067972042896,
+  "shipped": 1.5293869711358905
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.009788781449974826,
+ "keep_functions": false,
+ "status": "campaign"
+}

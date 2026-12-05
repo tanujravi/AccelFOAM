@@ -1,0 +1,6 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__comfortHotRoom
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__comfortHotRoom
+Running createPatch on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__comfortHotRoom
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__comfortHotRoom
+Running buoyantSimpleFoam (8 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__comfortHotRoom 

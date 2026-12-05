@@ -1,0 +1,4 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoPimpleFoam__RAS__squareBendLiq
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoPimpleFoam__RAS__squareBendLiq
+Running rhoPimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoPimpleFoam__RAS__squareBendLiq

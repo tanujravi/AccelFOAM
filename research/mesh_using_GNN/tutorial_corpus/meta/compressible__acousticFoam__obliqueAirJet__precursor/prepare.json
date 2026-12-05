@@ -1,0 +1,57 @@
+{
+ "tutorial": "compressible/acousticFoam/obliqueAirJet/precursor",
+ "case_id": "compressible__acousticFoam__obliqueAirJet__precursor",
+ "application": "rhoPimpleAdiabaticFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "too_large",
+ "notes": [
+  "tutorial solves p with PBiCGStab; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 3.902225526049733,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 1216000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"(p|rho)\"",
+   "final_key_was": "\"(p|rho)Final\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PBiCGStab",
+   "shipped_final_solver": "PBiCGStab"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PBiCGStab",
+   "preconditioner": "DIC",
+   "tolerance": "1e-9",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PBiCGStab",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "500",
+  "writeControl": "runTime",
+  "writeInterval": 0.05,
+  "startTime": 0.0,
+  "endTime": 0.05
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

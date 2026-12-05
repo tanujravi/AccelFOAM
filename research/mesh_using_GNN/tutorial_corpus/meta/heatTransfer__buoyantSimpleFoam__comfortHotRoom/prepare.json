@@ -1,0 +1,63 @@
+{
+ "tutorial": "heatTransfer/buoyantSimpleFoam/comfortHotRoom",
+ "case_id": "heatTransfer__buoyantSimpleFoam__comfortHotRoom",
+ "application": "buoyantSimpleFoam",
+ "field": "p_rgh",
+ "steady": "steady",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [
+  "tutorial decomposes into 8; redone with scotch into 3"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 1.6589006090071052,
+  "steps": [
+   "blockMesh",
+   "buoyantSimpleFoam",
+   "createPatch",
+   "decomposePar",
+   "topoSet"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_heatTransfer__buoyantSimpleFoam__comfortHotRoom/buoyantSimpleFoam -parallel"
+ },
+ "regions": [],
+ "n_cells": 48000,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "smoother": "GaussSeidel",
+   "tolerance": "1e-8",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 3000.0,
+  "startTime": 0.0,
+  "endTime": 3000.0
+ },
+ "criterion": "residualControl",
+ "n_procs": 3,
+ "decomposition_method": "scotch"
+}

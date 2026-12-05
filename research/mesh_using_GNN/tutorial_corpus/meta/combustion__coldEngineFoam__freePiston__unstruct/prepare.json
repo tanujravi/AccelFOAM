@@ -1,0 +1,51 @@
+{
+ "tutorial": "combustion/coldEngineFoam/freePiston",
+ "case_id": "combustion__coldEngineFoam__freePiston__unstruct",
+ "application": "coldEngineFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 6500,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-6",
+   "relTol": "0.1"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.001",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 0.03,
+  "startTime": 0.0,
+  "endTime": 0.03
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "unsupported",
+ "notes": [
+  "patch types ['wedge']"
+ ],
+ "unstruct": {
+  "base_case_id": "combustion__coldEngineFoam__freePiston"
+ }
+}

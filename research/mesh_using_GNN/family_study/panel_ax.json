@@ -1,0 +1,66 @@
+[
+ {
+  "nPreSweeps": 7,
+  "nPostSweeps": 1,
+  "nFinestSweeps": 2,
+  "nCellsInCoarsestLevel": 140,
+  "smoother": "GaussSeidel",
+  "interpolateCorrection": "no"
+ },
+ {
+  "nPreSweeps": 6,
+  "nPostSweeps": 3,
+  "nFinestSweeps": 4,
+  "nCellsInCoarsestLevel": 98,
+  "smoother": "FDIC",
+  "interpolateCorrection": "no"
+ },
+ {
+  "nPreSweeps": 9,
+  "nPostSweeps": 7,
+  "nFinestSweeps": 1,
+  "nCellsInCoarsestLevel": 156,
+  "smoother": "FDIC",
+  "interpolateCorrection": "yes"
+ },
+ {
+  "nPreSweeps": 0,
+  "nPostSweeps": 1,
+  "nFinestSweeps": 9,
+  "nCellsInCoarsestLevel": 258,
+  "smoother": "nonBlockingGaussSeidel",
+  "interpolateCorrection": "no"
+ },
+ {
+  "nPreSweeps": 9,
+  "nPostSweeps": 6,
+  "nFinestSweeps": 2,
+  "nCellsInCoarsestLevel": 4,
+  "smoother": "DICGaussSeidel",
+  "interpolateCorrection": "no"
+ },
+ {
+  "nPreSweeps": 2,
+  "nPostSweeps": 5,
+  "nFinestSweeps": 5,
+  "nCellsInCoarsestLevel": 33,
+  "smoother": "nonBlockingGaussSeidel",
+  "interpolateCorrection": "no"
+ },
+ {
+  "nPreSweeps": 8,
+  "nPostSweeps": 0,
+  "nFinestSweeps": 3,
+  "nCellsInCoarsestLevel": 8,
+  "smoother": "DICGaussSeidel",
+  "interpolateCorrection": "yes"
+ },
+ {
+  "nPreSweeps": 4,
+  "nPostSweeps": 4,
+  "nFinestSweeps": 4,
+  "nCellsInCoarsestLevel": 348,
+  "smoother": "nonBlockingGaussSeidel",
+  "interpolateCorrection": "yes"
+ }
+]

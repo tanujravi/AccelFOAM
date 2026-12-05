@@ -1,0 +1,69 @@
+{
+ "tutorial": "combustion/fireFoam/LES/smallPoolFire2D",
+ "case_id": "combustion__fireFoam__LES__smallPoolFire2D__unstruct",
+ "application": "fireFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "2D",
+ "regions": [],
+ "n_cells": 23080,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-6",
+   "relTol": "0.05",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 3.0,
+  "startTime": 0.0,
+  "endTime": 3.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "ok",
+ "notes": [],
+ "unstruct": {
+  "base_case_id": "combustion__fireFoam__LES__smallPoolFire2D",
+  "n_target": 22500,
+  "bl_first": null,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "2D",
+  "iterations": [
+   {
+    "h": 0.010110500592068732,
+    "ok": true,
+    "error": null,
+    "n_cells": 23080,
+    "layers": null
+   }
+  ],
+  "quality": {
+   "max_non_ortho": 22.5644,
+   "max_skewness": 0.353387,
+   "failed_checks": 0
+  },
+  "h": 0.010110500592068732
+ }
+}

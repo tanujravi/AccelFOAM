@@ -1,0 +1,16 @@
+steady_U0.1        ok=True done=True steps=823 p_its=2528 p_s=2.15616 wall_s=15 err=None
+steady_U0.3        ok=True done=True steps=748 p_its=2268 p_s=1.83207 wall_s=13 err=None
+steady_U1          ok=True done=True steps=793 p_its=3827 p_s=2.88756 wall_s=15 err=None
+steady_U10         ok=True done=True steps=839 p_its=4431 p_s=3.32705 wall_s=16 err=None
+steady_U3          ok=True done=True steps=824 p_its=4305 p_s=3.16355 wall_s=15 err=None
+transient_U0.1     ok=True done=True steps=1291 p_its=24847 p_s=34.7814 wall_s=55 err=None
+transient_U0.3     ok=True done=True steps=1233 p_its=23400 p_s=33.7595 wall_s=53 err=None
+transient_U1       ok=True done=True steps=1208 p_its=22260 p_s=31.698 wall_s=51 err=None
+transient_U10      ok=False done=False steps=64771 p_its=1095232 p_s=None wall_s=1594 err=killed by SIGTERM (returncode -15)
+transient_U3       ok=True done=True steps=1201 p_its=21912 p_s=31.1925 wall_s=51 err=None
+transient_osc15    ok=True done=True steps=1815 p_its=42123 p_s=57.6417 wall_s=100 err=None
+transient_osc5     ok=True done=True steps=1213 p_its=28591 p_s=37.9101 wall_s=62 err=None
+transient_U0.1     ok=True done=True steps=1276 p_its=24857 p_s=33.1934 wall_s=52 err=None
+transient_U0.3     ok=True done=True steps=1226 p_its=23243 p_s=31.6362 wall_s=49 err=None
+transient_U3       ok=True done=True steps=1205 p_its=22017 p_s=29.8799 wall_s=48 err=None
+transient_U5       ok=True done=True steps=1204 p_its=22097 p_s=29.9879 wall_s=48 err=None

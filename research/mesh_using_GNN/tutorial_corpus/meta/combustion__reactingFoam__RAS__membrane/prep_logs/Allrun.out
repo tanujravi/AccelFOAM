@@ -1,0 +1,6 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__membrane
+Running snappyHexMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__membrane
+Running createBaffles on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__membrane
+Restore 0/ from 0.orig/
+Running setFields on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__membrane
+Running reactingFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__membrane

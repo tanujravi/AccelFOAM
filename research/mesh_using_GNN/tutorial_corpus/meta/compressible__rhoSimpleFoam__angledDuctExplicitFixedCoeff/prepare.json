@@ -1,0 +1,60 @@
+{
+ "tutorial": "compressible/rhoSimpleFoam/angledDuctExplicitFixedCoeff",
+ "case_id": "compressible__rhoSimpleFoam__angledDuctExplicitFixedCoeff",
+ "application": "rhoSimpleFoam",
+ "field": "p",
+ "steady": "steady",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [
+  "shipped p block sets ['nCellsInCoarsestLevel']; the reference run uses stock values for these (the shipped anchor does not)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.1219350069295615,
+  "steps": [
+   "blockMesh",
+   "rhoSimpleFoam"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoSimpleFoam__angledDuctExplicitFixedCoeff/rhoSimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 28000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-08",
+   "relTol": "0.05",
+   "smoother": "GaussSeidel",
+   "nCellsInCoarsestLevel": "20"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 1000.0,
+  "startTime": 0.0,
+  "endTime": 1000.0
+ },
+ "criterion": "residualControl",
+ "n_procs": 1
+}

@@ -1,0 +1,57 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/LES/pitzDaily",
+ "case_id": "compressible__rhoPimpleFoam__LES__pitzDaily",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.08058295794762671,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 12225,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"(p|rho)\"",
+   "final_key_was": "\"(p|rho)Final\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-6",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 0.3,
+  "startTime": 0.0,
+  "endTime": 0.3
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

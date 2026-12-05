@@ -1,0 +1,65 @@
+{
+ "tutorial": "combustion/reactingFoam/RAS/membrane",
+ "case_id": "combustion__reactingFoam__RAS__membrane__unstruct",
+ "application": "reactingFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 18632,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-6",
+   "relTol": "0.1"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 10.0,
+  "startTime": 0.0,
+  "endTime": 10.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "mesh_failed",
+ "notes": [
+  "Exception: Wrong topology of boundary mesh for parametrization"
+ ],
+ "unstruct": {
+  "base_case_id": "combustion__reactingFoam__RAS__membrane",
+  "n_target": 18632,
+  "bl_first": 0.09035701880805702,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "3D",
+  "iterations": [
+   {
+    "h": 0.1832624706977605,
+    "ok": false,
+    "error": "Exception: Wrong topology of boundary mesh for parametrization",
+    "n_cells": null,
+    "layers": null
+   }
+  ]
+ }
+}

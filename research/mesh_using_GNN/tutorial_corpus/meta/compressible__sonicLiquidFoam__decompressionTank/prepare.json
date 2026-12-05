@@ -1,0 +1,57 @@
+{
+ "tutorial": "compressible/sonicLiquidFoam/decompressionTank",
+ "case_id": "compressible__sonicLiquidFoam__decompressionTank",
+ "application": "sonicLiquidFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with smoothSolver; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.03444724390283227,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 3725,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"p.*\"",
+   "final_key_was": "\"p.*\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "smoothSolver",
+   "shipped_final_solver": "smoothSolver"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "smoothSolver",
+   "smoother": "symGaussSeidel",
+   "tolerance": "1e-06",
+   "relTol": "0"
+  }
+ },
+ "shipped_solver": "smoothSolver",
+ "shipped_smoother": "symGaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "20",
+  "writeControl": "runTime",
+  "writeInterval": 0.0001,
+  "startTime": 0.0,
+  "endTime": 0.0001
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

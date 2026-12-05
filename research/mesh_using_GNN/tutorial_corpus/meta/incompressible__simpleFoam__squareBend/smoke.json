@@ -1,0 +1,32 @@
+{
+ "case_id": "incompressible__simpleFoam__squareBend",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 112000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 61.97552011499647,
+ "default_p_solve_s": 7.31701,
+ "p_solve_share": 0.11814968512837073,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.4240379608610623,
+  "FDIC": 2.323476392679524,
+  "symGaussSeidel": 2.2211805095250656,
+  "shipped": 1.3754115410529713
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.45448714750997415,
+ "keep_functions": false,
+ "status": "campaign"
+}

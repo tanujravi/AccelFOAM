@@ -1,0 +1,6 @@
+Running surfaceFeatureExtract on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__gasMixing__injectorPipe
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__gasMixing__injectorPipe
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__gasMixing__injectorPipe
+Running snappyHexMesh (8 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__gasMixing__injectorPipe 
+Restore 0/ from 0.orig/  [processor dirs]
+Running rhoSimpleFoam (8 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__gasMixing__injectorPipe 

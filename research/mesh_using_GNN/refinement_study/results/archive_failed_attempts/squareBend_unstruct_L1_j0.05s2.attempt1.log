@@ -1,0 +1,20 @@
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO 10-02 22:20:01] ax.storage.sqa_store.with_db_settings_base: Ax SQL storage initialized with SQLAlchemy 2.0.54
+  anchor 0: GaussSeidel     c10   12.7784
+  anchor 1: DIC             c10   None
+  anchor 2: FDIC            c10   None
+  anchor 3: symGaussSeidel  c10   None
+  anchor 4: DIC             c100  12.9189
+  anchor 5: GaussSeidel     c100  None
+[squareBend_unstruct_L1_j0.05s2] default p-solve 13.616s over 5 runs
+Traceback (most recent call last):
+  File "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py", line 233, in <module>
+    main()
+  File "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py", line 228, in main
+    run_campaign(Path(a.case), Path(a.out), a.cores, a.sobol, a.bo, a.repeat,
+  File "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py", line 153, in run_campaign
+    GenerationStep(generator=Generators.SOBOL, num_trials=n_sobol,
+  File "/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/ax/generation_strategy/generation_node.py", line 1070, in __new__
+    raise UserInputError(
+ax.exceptions.core.UserInputError: `num_trials` must be positive or -1 (indicating unlimited) for all generation steps.

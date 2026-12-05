@@ -1,0 +1,511 @@
+{
+  "config": {
+    "epochs": 300,
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "seeds": 2
+  },
+  "variants": {
+    "both": {
+      "backwardFacingStep2D": {
+        "seeds": [
+          {
+            "spearman": 0.8066521463959093,
+            "mae_log": 1.190706800491966,
+            "oracle_rel_cost": 0.19008299981197452,
+            "recommended_rel_cost": 0.19892624029654302,
+            "recommended_config": [
+              "DIC",
+              "algebraicPair",
+              4,
+              0,
+              2,
+              2,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9890813003276687,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 200,
+            "train_loss": 0.00238979933783412,
+            "seed": 0
+          },
+          {
+            "spearman": 0.8433418518551624,
+            "mae_log": 1.1280561902834885,
+            "oracle_rel_cost": 0.19008299981197452,
+            "recommended_rel_cost": 0.19892624029654302,
+            "recommended_config": [
+              "DIC",
+              "algebraicPair",
+              4,
+              0,
+              2,
+              2,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9890813003276687,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 200,
+            "train_loss": 0.0020014902111142874,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.8249969991255359,
+        "mean_captured": 0.9890813003276687,
+        "mean_recommended_rel_cost": 0.19892624029654302,
+        "oracle_rel_cost": 0.19008299981197452,
+        "any_floor_violation": false
+      },
+      "pitzDaily": {
+        "seeds": [
+          {
+            "spearman": 0.8575474586175857,
+            "mae_log": 0.1948930551479825,
+            "oracle_rel_cost": 0.5882861125836917,
+            "recommended_rel_cost": 0.6823447409239952,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              3,
+              0,
+              0,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.7715437073775574,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.006657702848315239,
+            "seed": 0
+          },
+          {
+            "spearman": 0.8578453673540721,
+            "mae_log": 0.3258243908198895,
+            "oracle_rel_cost": 0.5882861125836917,
+            "recommended_rel_cost": 0.6823447409239952,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              3,
+              0,
+              0,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.7715437073775574,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.006218745373189449,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.8576964129858289,
+        "mean_captured": 0.7715437073775574,
+        "mean_recommended_rel_cost": 0.6823447409239952,
+        "oracle_rel_cost": 0.5882861125836917,
+        "any_floor_violation": false
+      },
+      "squareBend": {
+        "seeds": [
+          {
+            "spearman": 0.5392510278494002,
+            "mae_log": 0.3283628865718678,
+            "oracle_rel_cost": 0.6717097117535895,
+            "recommended_rel_cost": 0.6859960466581227,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              23,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9564826148807359,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.006159259006381035,
+            "seed": 0
+          },
+          {
+            "spearman": 0.5143026775510234,
+            "mae_log": 0.3353985541952347,
+            "oracle_rel_cost": 0.6717097117535895,
+            "recommended_rel_cost": 0.6859960466581227,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              23,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9564826148807359,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.005684439558535814,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.5267768527002118,
+        "mean_captured": 0.9564826148807359,
+        "mean_recommended_rel_cost": 0.6859960466581227,
+        "oracle_rel_cost": 0.6717097117535895,
+        "any_floor_violation": false
+      }
+    },
+    "scalars_only": {
+      "backwardFacingStep2D": {
+        "seeds": [
+          {
+            "spearman": 0.8368858200161517,
+            "mae_log": 1.1695732974815034,
+            "oracle_rel_cost": 0.19008299981197452,
+            "recommended_rel_cost": 0.19905651508232827,
+            "recommended_config": [
+              "DIC",
+              "algebraicPair",
+              6,
+              0,
+              2,
+              2,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.988920450776721,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 200,
+            "train_loss": 0.001907222787849605,
+            "seed": 0
+          },
+          {
+            "spearman": 0.8025696777382407,
+            "mae_log": 1.2094589553395243,
+            "oracle_rel_cost": 0.19008299981197452,
+            "recommended_rel_cost": 0.19892624029654302,
+            "recommended_config": [
+              "DIC",
+              "algebraicPair",
+              4,
+              0,
+              2,
+              2,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9890813003276687,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 200,
+            "train_loss": 0.0023358562029898167,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.8197277488771962,
+        "mean_captured": 0.9890008755521948,
+        "mean_recommended_rel_cost": 0.19899137768943564,
+        "oracle_rel_cost": 0.19008299981197452,
+        "any_floor_violation": false
+      },
+      "pitzDaily": {
+        "seeds": [
+          {
+            "spearman": 0.7749539774908835,
+            "mae_log": 0.8244232511841325,
+            "oracle_rel_cost": 0.5882861125836917,
+            "recommended_rel_cost": 0.638778795962044,
+            "recommended_config": [
+              "DIC",
+              "algebraicPair",
+              2,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.8773597759958576,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.007644254248589277,
+            "seed": 0
+          },
+          {
+            "spearman": 0.8383330315398735,
+            "mae_log": 0.8200491857465754,
+            "oracle_rel_cost": 0.5882861125836917,
+            "recommended_rel_cost": 0.6316178471152849,
+            "recommended_config": [
+              "DIC",
+              "algebraicPair",
+              9,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.8947527983485825,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.008040880784392357,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.8066435045153785,
+        "mean_captured": 0.88605628717222,
+        "mean_recommended_rel_cost": 0.6351983215386645,
+        "oracle_rel_cost": 0.5882861125836917,
+        "any_floor_violation": false
+      },
+      "squareBend": {
+        "seeds": [
+          {
+            "spearman": 0.34121955070108206,
+            "mae_log": 0.5321560329383374,
+            "oracle_rel_cost": 0.6717097117535895,
+            "recommended_rel_cost": 0.7189695245128919,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              29,
+              0,
+              1,
+              1,
+              2,
+              true,
+              true
+            ],
+            "captured_fraction": 0.8560426109107749,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.010285153985023499,
+            "seed": 0
+          },
+          {
+            "spearman": 0.5088542345921669,
+            "mae_log": 0.34974246696505057,
+            "oracle_rel_cost": 0.6717097117535895,
+            "recommended_rel_cost": 0.7189695245128919,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              29,
+              0,
+              1,
+              1,
+              2,
+              true,
+              true
+            ],
+            "captured_fraction": 0.8560426109107749,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.014766179025173187,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.4250368926466245,
+        "mean_captured": 0.8560426109107749,
+        "mean_recommended_rel_cost": 0.7189695245128919,
+        "oracle_rel_cost": 0.6717097117535895,
+        "any_floor_violation": false
+      }
+    },
+    "graph_only": {
+      "backwardFacingStep2D": {
+        "seeds": [
+          {
+            "spearman": 0.7809570496552874,
+            "mae_log": 1.1902103858529443,
+            "oracle_rel_cost": 0.19008299981197452,
+            "recommended_rel_cost": 0.25634451637164574,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              10,
+              0,
+              2,
+              2,
+              1,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9181872753081014,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 200,
+            "train_loss": 0.0022213496267795563,
+            "seed": 0
+          },
+          {
+            "spearman": 0.8255131215872183,
+            "mae_log": 1.0900926918391938,
+            "oracle_rel_cost": 0.19008299981197452,
+            "recommended_rel_cost": 0.21894960917564263,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              6,
+              0,
+              2,
+              2,
+              2,
+              true,
+              true
+            ],
+            "captured_fraction": 0.9643585585227046,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 200,
+            "train_loss": 0.0019290063064545393,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.8032350856212529,
+        "mean_captured": 0.941272916915403,
+        "mean_recommended_rel_cost": 0.23764706277364417,
+        "oracle_rel_cost": 0.19008299981197452,
+        "any_floor_violation": false
+      },
+      "pitzDaily": {
+        "seeds": [
+          {
+            "spearman": 0.8946049237643314,
+            "mae_log": 0.21103652703001766,
+            "oracle_rel_cost": 0.5882861125836917,
+            "recommended_rel_cost": 0.6076498455894109,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              2,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9529679867559594,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.007215566001832485,
+            "seed": 0
+          },
+          {
+            "spearman": 0.8427838155200066,
+            "mae_log": 0.22003187344749903,
+            "oracle_rel_cost": 0.5882861125836917,
+            "recommended_rel_cost": 0.6823447409239952,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              3,
+              0,
+              0,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.7715437073775574,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.005973034538328648,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.868694369642169,
+        "mean_captured": 0.8622558470667584,
+        "mean_recommended_rel_cost": 0.6449972932567031,
+        "oracle_rel_cost": 0.5882861125836917,
+        "any_floor_violation": false
+      },
+      "squareBend": {
+        "seeds": [
+          {
+            "spearman": 0.5870350668906787,
+            "mae_log": 0.2980928539138688,
+            "oracle_rel_cost": 0.6717097117535895,
+            "recommended_rel_cost": 0.6859960466581227,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              23,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9564826148807359,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.0054205600172281265,
+            "seed": 0
+          },
+          {
+            "spearman": 0.5474518336534335,
+            "mae_log": 0.3146633102770406,
+            "oracle_rel_cost": 0.6717097117535895,
+            "recommended_rel_cost": 0.6859960466581227,
+            "recommended_config": [
+              "DIC",
+              "faceAreaPair",
+              23,
+              0,
+              1,
+              1,
+              2,
+              true,
+              false
+            ],
+            "captured_fraction": 0.9564826148807359,
+            "floor_violation": false,
+            "abstained_to_default": false,
+            "n_candidates": 206,
+            "train_loss": 0.00508376257494092,
+            "seed": 1
+          }
+        ],
+        "mean_spearman": 0.5672434502720561,
+        "mean_captured": 0.9564826148807359,
+        "mean_recommended_rel_cost": 0.6859960466581227,
+        "oracle_rel_cost": 0.6717097117535895,
+        "any_floor_violation": false
+      }
+    }
+  }
+}

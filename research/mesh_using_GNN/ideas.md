@@ -74,3 +74,26 @@ predictions over time"* — this reads as the rollout mode, but it isn't settled
 that rollout is what's actually needed. Whether the cost model needs one-shot or
 rollout is itself an open question (§4.7) and should probably be answered before
 committing to the harder of the two.
+
+## Idea: cost regressor rather than a config classifier
+
+Rather than a network that classifies "which GAMG config is best for this
+case", make one that **predicts computation time** (iteration count or
+another objective metric) with the GAMG parameters as an *input* alongside
+the GNN embedding and the physics details.
+
+Motivation: it uses **all** the trial data, not just the best trial. A
+classifier turns a whole BO campaign on one case into a single training
+label; a regressor turns each trial into its own training row. It may also
+transfer better across cases, since it can learn structure in the
+configuration space itself rather than a case-to-index lookup.
+
+Caveat noted at the time: *"if the neural network is made in such a way we
+need to be smart during inference"* — recommending a config now means
+optimizing over the model, which is cheap but can exploit the model's own
+errors.
+
+Written up as a design decision in
+`gamg_surrogate_test/cost_regressor_design.md`, including the inference
+strategy, the three routes back to a classifier if one is wanted, and why
+`(case, config, cost)` is the data format to collect regardless.

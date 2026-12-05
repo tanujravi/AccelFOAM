@@ -1,0 +1,57 @@
+{
+ "tutorial": "basic/simpleFoam/implicitAMI",
+ "case_id": "basic__simpleFoam__implicitAMI",
+ "application": "simpleFoam",
+ "field": "p",
+ "steady": "steady",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.02362483402248472,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 24,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-7",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "10",
+  "writeControl": "runTime",
+  "writeInterval": 100.0,
+  "startTime": 0.0,
+  "endTime": 100.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

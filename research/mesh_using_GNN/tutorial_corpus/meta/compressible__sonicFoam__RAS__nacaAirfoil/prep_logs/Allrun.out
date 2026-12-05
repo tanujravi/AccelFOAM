@@ -1,0 +1,3 @@
+Restore 0/ from 0.orig/
+Running star4ToFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__sonicFoam__RAS__nacaAirfoil
+Running sonicFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__sonicFoam__RAS__nacaAirfoil

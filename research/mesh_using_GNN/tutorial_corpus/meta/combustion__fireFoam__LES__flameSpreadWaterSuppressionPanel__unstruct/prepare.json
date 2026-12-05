@@ -1,0 +1,51 @@
+{
+ "tutorial": "combustion/fireFoam/LES/flameSpreadWaterSuppressionPanel",
+ "case_id": "combustion__fireFoam__LES__flameSpreadWaterSuppressionPanel__unstruct",
+ "application": "fireFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 4000,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-5",
+   "relTol": "0.01",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 10.0,
+  "startTime": 0.0,
+  "endTime": 10.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "unsupported",
+ "notes": [
+  "patch types ['mappedWall']"
+ ],
+ "unstruct": {
+  "base_case_id": "combustion__fireFoam__LES__flameSpreadWaterSuppressionPanel"
+ }
+}

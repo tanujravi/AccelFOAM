@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__chtMultiRegionFoam__solarBeamWithTrees",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 39384,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 290.524212100001,
+ "default_p_solve_s": 18.94955,
+ "p_solve_share": 0.06524428453381076,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.4635255190756509,
+  "FDIC": 2.238232042449557,
+  "symGaussSeidel": 2.0550614658395583,
+  "shipped": 1.4171091134090257
+ },
+ "slots": 9,
+ "projected_campaign_h": 2.130510888733341,
+ "keep_functions": false,
+ "status": "campaign"
+}

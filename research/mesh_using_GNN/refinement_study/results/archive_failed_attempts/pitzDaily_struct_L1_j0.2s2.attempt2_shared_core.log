@@ -1,0 +1,4 @@
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO 10-02 22:58:05] ax.storage.sqa_store.with_db_settings_base: Ax SQL storage initialized with SQLAlchemy 2.0.54
+  anchor 0: GaussSeidel     c10   26.6183

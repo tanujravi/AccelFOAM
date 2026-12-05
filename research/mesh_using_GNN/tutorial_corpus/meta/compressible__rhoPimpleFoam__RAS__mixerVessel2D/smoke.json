@@ -1,0 +1,32 @@
+{
+ "case_id": "compressible__rhoPimpleFoam__RAS__mixerVessel2D",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 3072,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 7.386897353921086,
+ "default_p_solve_s": 0.759695,
+ "p_solve_share": 0.10335986394557824,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.2330027181961183,
+  "FDIC": 1.9725811016263104,
+  "symGaussSeidel": 1.8725277907581332,
+  "shipped": 1.062477704868401
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.0541705805954213,
+ "keep_functions": false,
+ "status": "campaign"
+}

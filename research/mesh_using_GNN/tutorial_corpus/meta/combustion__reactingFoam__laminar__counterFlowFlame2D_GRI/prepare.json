@@ -1,0 +1,57 @@
+{
+ "tutorial": "combustion/reactingFoam/laminar/counterFlowFlame2D_GRI",
+ "case_id": "combustion__reactingFoam__laminar__counterFlowFlame2D_GRI",
+ "application": "reactingFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.03556889796163887,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 4000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-6",
+   "relTol": "0.1"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.05",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 0.5,
+  "startTime": 0.0,
+  "endTime": 0.5
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

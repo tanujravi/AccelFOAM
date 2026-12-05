@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeaterImplicit",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 3,
+ "n_cells": 0,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 139.9988677299989,
+ "default_p_solve_s": 46.547498000000004,
+ "p_solve_share": 0.3372762698355192,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.6365081534564971,
+  "FDIC": 1.8311315035665288,
+  "symGaussSeidel": 1.4541887944224199,
+  "shipped": 0.8274661722956623
+ },
+ "slots": 3,
+ "projected_campaign_h": 3.84996886257497,
+ "keep_functions": false,
+ "status": "campaign"
+}

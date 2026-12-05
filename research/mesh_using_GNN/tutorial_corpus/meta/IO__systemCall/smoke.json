@@ -1,0 +1,32 @@
+{
+ "case_id": "IO__systemCall",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 3,
+ "n_cells": 1280,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 1.9572981470264494,
+ "default_p_solve_s": 0.0010405,
+ "p_solve_share": 0.026012499999999997,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.098395002402691,
+  "FDIC": 1.3564055742431524,
+  "symGaussSeidel": 1.0570398846708315,
+  "shipped": 0.9911388755406055
+ },
+ "slots": 3,
+ "projected_campaign_h": 0.05382569904322737,
+ "keep_functions": false,
+ "status": "campaign"
+}

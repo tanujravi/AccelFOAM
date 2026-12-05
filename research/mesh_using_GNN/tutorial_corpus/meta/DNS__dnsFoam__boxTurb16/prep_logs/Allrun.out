@@ -1,0 +1,4 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/DNS__dnsFoam__boxTurb16
+Running boxTurb on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/DNS__dnsFoam__boxTurb16
+Running dnsFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/DNS__dnsFoam__boxTurb16

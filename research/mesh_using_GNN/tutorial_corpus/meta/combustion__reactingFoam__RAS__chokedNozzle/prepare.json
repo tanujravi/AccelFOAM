@@ -1,0 +1,65 @@
+{
+ "tutorial": "combustion/reactingFoam/RAS/chokedNozzle",
+ "case_id": "combustion__reactingFoam__RAS__chokedNozzle",
+ "application": "reactingFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [
+  "shipped p block sets ['agglomerator', 'cacheAgglomeration', 'mergeLevels', 'nCellsInCoarsestLevel']; the reference run uses stock values for these (the shipped anchor does not)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.9131597890518606,
+  "steps": [
+   "blockMesh",
+   "decomposePar",
+   "reactingFoam"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_combustion__reactingFoam__RAS__chokedNozzle/reactingFoam -parallel"
+ },
+ "regions": [],
+ "n_cells": 15600,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-07",
+   "relTol": "0.01",
+   "smoother": "GaussSeidel",
+   "cacheAgglomeration": "true",
+   "nCellsInCoarsestLevel": "1",
+   "agglomerator": "faceAreaPair",
+   "mergeLevels": "1"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.02",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 1.0,
+  "startTime": 0.0,
+  "endTime": 1.0
+ },
+ "criterion": "endTime",
+ "n_procs": 3,
+ "decomposition_method": "scotch"
+}

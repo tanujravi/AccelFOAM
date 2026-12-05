@@ -1,0 +1,57 @@
+{
+ "tutorial": "combustion/XiFoam/RAS/moriyoshiHomogeneous",
+ "case_id": "combustion__XiFoam__RAS__moriyoshiHomogeneous",
+ "application": "XiFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.031005987082608044,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 2450,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"(p|rho)\"",
+   "final_key_was": "\"(p|rho)Final\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-06",
+   "relTol": "0.1"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "20",
+  "writeControl": "runTime",
+  "writeInterval": 0.005,
+  "startTime": 0.0,
+  "endTime": 0.005
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

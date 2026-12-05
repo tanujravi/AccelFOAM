@@ -1,0 +1,12 @@
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO 10-02 22:20:02] ax.storage.sqa_store.with_db_settings_base: Ax SQL storage initialized with SQLAlchemy 2.0.54
+  anchor 0: GaussSeidel     c10   None
+Traceback (most recent call last):
+  File "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py", line 233, in <module>
+    main()
+  File "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py", line 228, in main
+    run_campaign(Path(a.case), Path(a.out), a.cores, a.sobol, a.bo, a.repeat,
+  File "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py", line 141, in run_campaign
+    raise RuntimeError(f"{case}: stock default did not converge")
+RuntimeError: /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/refinement_study/data/squareBend_unstruct_L2: stock default did not converge

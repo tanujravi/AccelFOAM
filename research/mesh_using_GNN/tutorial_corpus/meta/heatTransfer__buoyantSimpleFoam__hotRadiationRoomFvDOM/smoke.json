@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__buoyantSimpleFoam__hotRadiationRoomFvDOM",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 104000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 378.9662712330464,
+ "default_p_solve_s": 21.4135,
+ "p_solve_share": 0.05652087842474792,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.5069045228477362,
+  "FDIC": 2.329707894552502,
+  "symGaussSeidel": 2.267714292385645,
+  "shipped": 3.000513694631891
+ },
+ "slots": 9,
+ "projected_campaign_h": 2.7790859890423407,
+ "keep_functions": false,
+ "status": "campaign"
+}

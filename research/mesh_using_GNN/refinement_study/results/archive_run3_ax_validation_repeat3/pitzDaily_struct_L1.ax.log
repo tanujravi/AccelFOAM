@@ -1,0 +1,116 @@
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[INFO 10-02 21:58:14] ax.storage.sqa_store.with_db_settings_base: Ax SQL storage initialized with SQLAlchemy 2.0.54
+  anchor 0: GaussSeidel     c10   1.8655
+  anchor 1: DIC             c10   1.1659
+  anchor 2: FDIC            c10   1.18387
+  anchor 3: symGaussSeidel  c10   2.28582
+  anchor 4: DIC             c100  1.18264
+  anchor 5: GaussSeidel     c100  1.84847
+[pitzDaily_struct_L1] default p-solve 1.870s over 5 runs
+/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/scripts/ax_campaign.py:136: DeprecationWarning: The `AxClient` class is deprecated and will be removed in Ax 1.4.0. Please migrate to the modern Ax API / `Client` class, found under ax/api. For example usage, check out the tutorials at https://ax.dev 
+  ax = AxClient(random_seed=seed, generation_strategy=gs, verbose_logging=False)
+[WARNING 10-02 21:59:38] ax.service.ax_client: Random seed set to 0. Note that this setting only affects the Sobol quasi-random generator and BoTorch-powered Bayesian optimization models. For the latter models, setting random seed to the same number for two optimizations will make the generated trials similar, but not exactly the same, and over time the trials will diverge more.
+  ax_default   0: GaussSeidel            pre0 post2 fin2 c10   interp=no  rel=1.003 +- 0.000
+  ax_sobol   1: FDIC                   pre4 post10 fin4 c556  interp=yes rel=2.790 +- 0.004
+  ax_sobol   2: nonBlockingGaussSeidel pre9 post1 fin9 c115  interp=no  rel=1.720 +- 0.001
+  ax_sobol   3: DICGaussSeidel         pre6 post6 fin2 c994  interp=no  rel=4.530 +- 0.003
+  ax_sobol   4: symGaussSeidel         pre1 post3 fin6 c428  interp=yes rel=2.232 +- 0.002
+  ax_sobol   5: DIC                    pre0 post7 fin9 c335  interp=no  rel=1.227 +- 0.001
+  ax_sobol   6: symGaussSeidel         pre8 post4 fin4 c777  interp=yes rel=3.951 +- 0.003
+  ax_sobol   7: GaussSeidel            pre10 post8 fin7 c149  interp=yes rel=3.265 +- 0.004
+  ax_sobol   8: nonBlockingGaussSeidel pre3 post0 fin1 c715  interp=no  rel=1.843 +- 0.005
+  ax_sobol   9: GaussSeidel            pre3 post6 fin7 c833  interp=no  rel=2.488 +- 0.002
+  ax_sobol  10: FDIC                   pre10 post3 fin2 c282  interp=yes rel=2.284 +- 0.004
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  11: nonBlockingGaussSeidel pre0 post4 fin9 c2    interp=no  rel=1.492 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  12: GaussSeidel            pre0 post7 fin1 c2    interp=no  rel=1.708 +- 0.001
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  13: DIC                    pre0 post0 fin1 c2    interp=no  rel=0.629 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  14: DIC                    pre3 post0 fin10 c2    interp=no  rel=1.427 +- 0.003
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+  ax_bo  15: DIC                    pre0 post0 fin1 c2    interp=yes rel=0.749 +- 0.005
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  16: DIC                    pre0 post1 fin1 c1000 interp=no  rel=0.955 +- 0.014
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  17: FDIC                   pre0 post0 fin1 c2    interp=no  rel=0.645 +- 0.001
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  18: DIC                    pre0 post0 fin4 c2    interp=no  rel=0.812 +- 0.006
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+  ax_bo  19: DIC                    pre0 post2 fin1 c2    interp=no  rel=0.721 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+  ax_bo  20: DIC                    pre10 post0 fin10 c2    interp=yes rel=1.540 +- 0.001
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  21: DIC                    pre0 post0 fin1 c271  interp=no  rel=0.651 +- 0.001
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  22: DIC                    pre10 post0 fin10 c1000 interp=no  rel=1.923 +- 0.003
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+  ax_bo  23: DIC                    pre0 post10 fin10 c1000 interp=yes rel=1.336 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/linear_operator/utils/cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+  ax_bo  24: DIC                    pre1 post0 fin1 c2    interp=no  rel=1.295 +- 0.001
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  25: DIC                    pre0 post0 fin10 c1000 interp=yes rel=1.384 +- 0.007
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  26: nonBlockingGaussSeidel pre0 post0 fin1 c26   interp=no  rel=1.003 +- 0.003
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  27: DIC                    pre2 post0 fin1 c2    interp=no  rel=1.211 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  28: DIC                    pre0 post0 fin1 c40   interp=no  rel=0.612 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  29: DIC                    pre0 post0 fin1 c114  interp=no  rel=0.634 +- 0.003
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  30: DICGaussSeidel         pre0 post0 fin1 c48   interp=no  rel=0.784 +- 0.005
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  31: symGaussSeidel         pre0 post0 fin1 c48   interp=no  rel=1.033 +- 0.004
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  32: DIC                    pre0 post0 fin1 c58   interp=no  rel=0.638 +- 0.004
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  33: FDIC                   pre0 post0 fin1 c362  interp=no  rel=0.693 +- 0.002
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(
+  ax_bo  34: DIC                    pre0 post0 fin1 c180  interp=no  rel=0.655 +- 0.010
+/home/tanuj/projects/AccelFOAM/.venv/lib/python3.12/site-packages/gpytorch/likelihoods/noise_models.py:150: NumericalWarning: Very small noise values detected. This will likely lead to numerical instabilities. Rounding small noise values up to 1e-06.
+  warnings.warn(

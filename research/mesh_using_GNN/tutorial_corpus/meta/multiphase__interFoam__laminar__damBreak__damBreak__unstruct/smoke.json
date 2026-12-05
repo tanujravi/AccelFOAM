@@ -1,0 +1,32 @@
+{
+ "case_id": "multiphase__interFoam__laminar__damBreak__damBreak__unstruct",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 2415,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 4.445749297970906,
+ "default_p_solve_s": 1.96134,
+ "p_solve_share": 0.44374208144796384,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.0215668879439566,
+  "FDIC": 1.683323646078701,
+  "symGaussSeidel": 1.92000367095965,
+  "shipped": 0.6584579930047825
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.03260216151845331,
+ "keep_functions": false,
+ "status": "campaign"
+}

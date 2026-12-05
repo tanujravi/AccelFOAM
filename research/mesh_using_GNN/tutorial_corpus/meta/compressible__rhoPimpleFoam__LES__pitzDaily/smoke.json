@@ -1,0 +1,32 @@
+{
+ "case_id": "compressible__rhoPimpleFoam__LES__pitzDaily",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 12225,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 1015.0738561241888,
+ "default_p_solve_s": 339.801,
+ "p_solve_share": 0.3348353911492565,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 0.6227468430051707,
+  "FDIC": 0.9140997230732106,
+  "symGaussSeidel": 1.7791001203645662,
+  "shipped": 0.47163192574477414
+ },
+ "slots": 9,
+ "projected_campaign_h": 7.443874944910718,
+ "keep_functions": false,
+ "status": "campaign"
+}

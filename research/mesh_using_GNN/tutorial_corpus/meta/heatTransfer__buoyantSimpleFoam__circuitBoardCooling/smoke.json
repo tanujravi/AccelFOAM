@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__buoyantSimpleFoam__circuitBoardCooling",
+ "criterion": "endTime",
+ "default_smoother": "DICGaussSeidel",
+ "n_procs": 1,
+ "n_cells": 2000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 5.443846402224153,
+ "default_p_solve_s": 0.888957,
+ "p_solve_share": 0.1643173752310536,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 0.8460026750450246,
+  "FDIC": 1.2293957975470131,
+  "symGaussSeidel": 1.563708930803177,
+  "shipped": 1.0867027314032063
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.039921540282977126,
+ "keep_functions": false,
+ "status": "campaign"
+}

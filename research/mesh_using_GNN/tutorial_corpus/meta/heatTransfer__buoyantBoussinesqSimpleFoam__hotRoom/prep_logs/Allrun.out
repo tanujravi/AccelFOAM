@@ -1,0 +1,4 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantBoussinesqSimpleFoam__hotRoom
+Running setFields on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantBoussinesqSimpleFoam__hotRoom
+Running buoyantBoussinesqSimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantBoussinesqSimpleFoam__hotRoom

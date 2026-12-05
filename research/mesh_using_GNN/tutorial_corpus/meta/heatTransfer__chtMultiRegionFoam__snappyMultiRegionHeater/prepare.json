@@ -1,0 +1,42 @@
+{
+ "tutorial": "heatTransfer/chtMultiRegionFoam/snappyMultiRegionHeater",
+ "case_id": "heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater",
+ "application": "chtMultiRegionFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "prep_failed",
+ "notes": [
+  "no mesh after pre-processing"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 29.267165417000797,
+  "steps": [
+   "blockMesh",
+   "changeDictionary.bottomAir",
+   "changeDictionary.heater",
+   "changeDictionary.leftSolid",
+   "changeDictionary.rightSolid",
+   "changeDictionary.topAir",
+   "chtMultiRegionFoam",
+   "decomposePar",
+   "redistributePar.redist-bottomAir",
+   "redistributePar.redist-heater",
+   "redistributePar.redist-leftSolid",
+   "redistributePar.redist-rightSolid",
+   "redistributePar.redist-topAir",
+   "snappyHexMesh",
+   "splitMeshRegions",
+   "surfaceFeatureExtract"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater/chtMultiRegionFoam -parallel"
+ },
+ "regions": [
+  "bottomAir",
+  "topAir"
+ ],
+ "n_cells": null
+}

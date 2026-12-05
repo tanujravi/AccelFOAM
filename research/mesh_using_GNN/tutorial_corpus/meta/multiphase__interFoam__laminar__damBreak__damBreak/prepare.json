@@ -1,0 +1,60 @@
+{
+ "tutorial": "multiphase/interFoam/laminar/damBreak/damBreak",
+ "case_id": "multiphase__interFoam__laminar__damBreak__damBreak",
+ "application": "interFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p_rgh with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.06281984003726393,
+  "steps": [
+   "blockMesh",
+   "interFoam",
+   "setFields"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_multiphase__interFoam__laminar__damBreak__damBreak/interFoam"
+ },
+ "regions": [],
+ "n_cells": 2268,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-07",
+   "relTol": "0.05"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.05",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 1.0,
+  "startTime": 0.0,
+  "endTime": 1.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

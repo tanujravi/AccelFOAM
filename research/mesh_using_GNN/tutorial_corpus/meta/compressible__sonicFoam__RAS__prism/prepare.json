@@ -1,0 +1,57 @@
+{
+ "tutorial": "compressible/sonicFoam/RAS/prism",
+ "case_id": "compressible__sonicFoam__RAS__prism",
+ "application": "sonicFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with smoothSolver; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.05130495806224644,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 6636,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"p.*\"",
+   "final_key_was": "\"p.*\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "smoothSolver",
+   "shipped_final_solver": "smoothSolver"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "smoothSolver",
+   "smoother": "symGaussSeidel",
+   "tolerance": "1e-08",
+   "relTol": "0"
+  }
+ },
+ "shipped_solver": "smoothSolver",
+ "shipped_smoother": "symGaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "runTime",
+  "writeInterval_was": "0.0001",
+  "writeControl": "runTime",
+  "writeInterval": 0.0004,
+  "startTime": 0.0,
+  "endTime": 0.0004
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__buoyantSimpleFoam__roomWithThickCeiling",
+ "criterion": "endTime",
+ "default_smoother": "DICGaussSeidel",
+ "n_procs": 1,
+ "n_cells": 2000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 19.58476001300005,
+ "default_p_solve_s": 3.06584,
+ "p_solve_share": 0.1569810547875064,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 0.8010692012629491,
+  "FDIC": 1.2088563003940191,
+  "symGaussSeidel": 1.486525715627691,
+  "shipped": 1.0780373405004826
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.14362157342866705,
+ "keep_functions": false,
+ "status": "campaign"
+}

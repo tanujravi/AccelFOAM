@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__reactingFoam__RAS__DLR_A_LTS",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 3,
+ "n_cells": 3466,
+ "default_ok": false,
+ "default_error": "timeout after 3600s",
+ "default_wall_s": 3600.0104368530447,
+ "default_p_solve_s": null,
+ "p_solve_share": null,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": false,
+ "smoke_rel": {
+  "DIC": null,
+  "FDIC": null,
+  "symGaussSeidel": null,
+  "shipped": null
+ },
+ "slots": 3,
+ "projected_campaign_h": null,
+ "keep_functions": false,
+ "status": "default_failed"
+}

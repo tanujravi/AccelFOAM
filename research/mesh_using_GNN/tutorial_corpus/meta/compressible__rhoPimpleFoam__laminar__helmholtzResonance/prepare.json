@@ -1,0 +1,21 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/laminar/helmholtzResonance",
+ "case_id": "compressible__rhoPimpleFoam__laminar__helmholtzResonance",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "prep_failed",
+ "notes": [
+  "Allrun ended without launching the application"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": false,
+  "returncode": -15,
+  "wall_time": 1.5949411250185221,
+  "steps": []
+ },
+ "regions": [],
+ "n_cells": null
+}

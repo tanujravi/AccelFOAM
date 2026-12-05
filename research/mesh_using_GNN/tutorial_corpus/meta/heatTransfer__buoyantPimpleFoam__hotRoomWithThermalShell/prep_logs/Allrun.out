@@ -1,0 +1,5 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell
+Running createPatch on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell
+Running makeFaMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell
+Running buoyantPimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell

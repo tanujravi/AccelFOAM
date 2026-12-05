@@ -1,0 +1,158 @@
+{
+  "cases": {
+    "backwardFacingStep2D": {
+      "oracle_rel_cost": 0.19384921700824626,
+      "oracle_config": [
+        "DIC",
+        "algebraicPair",
+        6,
+        0,
+        2,
+        2,
+        2,
+        true,
+        true
+      ],
+      "default_rel_cost": 1.0,
+      "n_measured_configs": 161,
+      "shared_menu": {
+        "config": [
+          "FDIC",
+          "faceAreaPair",
+          140,
+          0,
+          3,
+          1,
+          2,
+          true,
+          false
+        ],
+        "train_mean_rel_cost": 0.8152973073480745,
+        "held_out_rel_cost": 0.26873002229444787,
+        "captured_fraction": 0.9071131519486875,
+        "beats_default": true
+      },
+      "full_menu_nearest": {
+        "config": [
+          "DIC",
+          "faceAreaPair",
+          23,
+          0,
+          1,
+          1,
+          2,
+          true,
+          false
+        ],
+        "train_mean_rel_cost": 0.6397748951191864,
+        "held_out_rel_cost": 0.21790606785033173,
+        "imputed": true,
+        "captured_fraction": 0.9701583731609034,
+        "beats_default": true
+      }
+    },
+    "pitzDaily": {
+      "oracle_rel_cost": 0.5919998204854187,
+      "oracle_config": [
+        "DIC",
+        "faceAreaPair",
+        20,
+        0,
+        1,
+        1,
+        2,
+        true,
+        false
+      ],
+      "default_rel_cost": 1.0,
+      "n_measured_configs": 173,
+      "shared_menu": {
+        "config": [
+          "FDIC",
+          "faceAreaPair",
+          140,
+          0,
+          3,
+          1,
+          2,
+          true,
+          false
+        ],
+        "train_mean_rel_cost": 0.6209725224967906,
+        "held_out_rel_cost": 0.6573795919970156,
+        "captured_fraction": 0.8397555324868177,
+        "beats_default": true
+      },
+      "full_menu_nearest": {
+        "config": [
+          "FDIC",
+          "faceAreaPair",
+          140,
+          0,
+          3,
+          1,
+          2,
+          true,
+          false
+        ],
+        "train_mean_rel_cost": 0.6209725224967906,
+        "held_out_rel_cost": 0.6573795919970156,
+        "imputed": false,
+        "captured_fraction": 0.8397555324868177,
+        "beats_default": true
+      }
+    },
+    "squareBend": {
+      "oracle_rel_cost": 0.6717097117535895,
+      "oracle_config": [
+        "symGaussSeidel",
+        "faceAreaPair",
+        52,
+        0,
+        1,
+        1,
+        2,
+        true,
+        false
+      ],
+      "default_rel_cost": 1.0,
+      "n_measured_configs": 196,
+      "shared_menu": {
+        "config": [
+          "FDIC",
+          "faceAreaPair",
+          140,
+          0,
+          3,
+          1,
+          2,
+          true,
+          false
+        ],
+        "train_mean_rel_cost": 0.4630548071457317,
+        "held_out_rel_cost": 0.9732150226991333,
+        "captured_fraction": 0.08158930757269994,
+        "beats_default": true
+      },
+      "full_menu_nearest": {
+        "config": [
+          "FDIC",
+          "faceAreaPair",
+          140,
+          0,
+          3,
+          1,
+          2,
+          true,
+          false
+        ],
+        "train_mean_rel_cost": 0.4630548071457317,
+        "held_out_rel_cost": 0.9732150226991333,
+        "imputed": false,
+        "captured_fraction": 0.08158930757269994,
+        "beats_default": true
+      }
+    }
+  },
+  "n_shared_configs": 43
+}

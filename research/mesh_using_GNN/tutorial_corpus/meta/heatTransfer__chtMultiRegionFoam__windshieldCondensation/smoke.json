@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__chtMultiRegionFoam__windshieldCondensation",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 118890,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 743.8539752189972,
+ "default_p_solve_s": 167.9975739,
+ "p_solve_share": 0.22591250322736808,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.4309950752211429,
+  "FDIC": 2.2094581551573227,
+  "symGaussSeidel": 2.016318522561712,
+  "shipped": 1.4300438841039718
+ },
+ "slots": 9,
+ "projected_campaign_h": 5.45492915160598,
+ "keep_functions": true,
+ "status": "campaign"
+}

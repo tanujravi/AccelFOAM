@@ -1,0 +1,59 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/laminar/sineWaveDamping",
+ "case_id": "compressible__rhoPimpleFoam__laminar__sineWaveDamping",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.035781357903033495,
+  "steps": [
+   "blockMesh",
+   "rhoPimpleFoam"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoPimpleFoam__laminar__sineWaveDamping/rhoPimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 1000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-08",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "runTime",
+  "writeInterval_was": "0.0002",
+  "writeControl": "runTime",
+  "writeInterval": 0.02,
+  "startTime": 0.0,
+  "endTime": 0.02
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

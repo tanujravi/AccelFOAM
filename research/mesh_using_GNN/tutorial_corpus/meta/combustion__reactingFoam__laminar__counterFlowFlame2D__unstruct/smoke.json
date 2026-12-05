@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__reactingFoam__laminar__counterFlowFlame2D__unstruct",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 4130,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 45.6112215120811,
+ "default_p_solve_s": 5.19169,
+ "p_solve_share": 0.11392780337941628,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.1257471073966279,
+  "FDIC": 1.8700269083862866,
+  "symGaussSeidel": 2.2166385127001034,
+  "shipped": 1.4363068673206605
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.33448229108859473,
+ "keep_functions": false,
+ "status": "campaign"
+}
