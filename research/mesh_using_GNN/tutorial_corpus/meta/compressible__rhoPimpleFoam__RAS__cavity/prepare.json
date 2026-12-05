@@ -1,0 +1,57 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/cavity",
+ "case_id": "compressible__rhoPimpleFoam__RAS__cavity",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.015681567136198282,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 400,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-06",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "runTime",
+  "writeInterval_was": "0.1",
+  "writeControl": "runTime",
+  "writeInterval": 1.0,
+  "startTime": 0.0,
+  "endTime": 1.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

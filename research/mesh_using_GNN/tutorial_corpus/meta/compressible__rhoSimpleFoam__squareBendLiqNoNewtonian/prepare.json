@@ -1,0 +1,58 @@
+{
+ "tutorial": "compressible/rhoSimpleFoam/squareBendLiqNoNewtonian",
+ "case_id": "compressible__rhoSimpleFoam__squareBendLiqNoNewtonian",
+ "application": "rhoSimpleFoam",
+ "field": "p",
+ "steady": "steady",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.3144014880526811,
+  "steps": [
+   "blockMesh",
+   "rhoSimpleFoam",
+   "topoSet"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoSimpleFoam__squareBendLiqNoNewtonian/rhoSimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 112000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "smoother": "GaussSeidel",
+   "tolerance": "1e-7",
+   "relTol": "0.1"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 500.0,
+  "startTime": 0.0,
+  "endTime": 500.0
+ },
+ "criterion": "residualControl",
+ "n_procs": 1
+}

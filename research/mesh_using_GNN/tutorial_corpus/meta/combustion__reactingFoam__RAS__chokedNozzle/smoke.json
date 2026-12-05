@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__reactingFoam__RAS__chokedNozzle",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 3,
+ "n_cells": 15600,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 350.40981794602703,
+ "default_p_solve_s": 75.05292844,
+ "p_solve_share": 0.21566313738110976,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.4812106777268876,
+  "FDIC": 1.73293441979384,
+  "symGaussSeidel": 1.6222333735762755,
+  "shipped": 1.1201982044872758
+ },
+ "slots": 3,
+ "projected_campaign_h": 9.636269993515743,
+ "keep_functions": false,
+ "status": "campaign"
+}

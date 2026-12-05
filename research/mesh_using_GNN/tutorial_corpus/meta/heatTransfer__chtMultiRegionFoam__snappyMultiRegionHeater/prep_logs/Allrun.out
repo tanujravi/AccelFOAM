@@ -1,0 +1,17 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater
+Running surfaceFeatureExtract on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater
+Running snappyHexMesh (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Restore 0/ from 0.orig/  [processor dirs]
+Running splitMeshRegions (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running changeDictionary (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running changeDictionary (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running changeDictionary (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running changeDictionary (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running changeDictionary (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running redistributePar (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running redistributePar (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running redistributePar (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running redistributePar (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running redistributePar (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 
+Running chtMultiRegionFoam (4 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater 

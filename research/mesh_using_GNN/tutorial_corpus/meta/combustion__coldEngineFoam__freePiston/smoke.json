@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__coldEngineFoam__freePiston",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 6500,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 31.575543669052422,
+ "default_p_solve_s": 7.25548,
+ "p_solve_share": 0.2300405833861763,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 0.639586905346028,
+  "FDIC": 0.9688842089014097,
+  "symGaussSeidel": 1.6047043062623008,
+  "shipped": 0.7765909354033089
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.23155398690638446,
+ "keep_functions": false,
+ "status": "campaign"
+}

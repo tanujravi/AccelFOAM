@@ -1,0 +1,55 @@
+{
+ "tutorial": "heatTransfer/buoyantBoussinesqPimpleFoam/BenardCells",
+ "case_id": "heatTransfer__buoyantBoussinesqPimpleFoam__BenardCells",
+ "application": "buoyantBoussinesqPimpleFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.01624669902957976,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 900,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "smoother": "DIC",
+   "tolerance": "1e-8",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "DIC",
+ "default_smoother": "DIC",
+ "write": {
+  "writeControl_was": "runTime",
+  "writeInterval_was": "50",
+  "writeControl": "runTime",
+  "writeInterval": 1000.0,
+  "startTime": 0.0,
+  "endTime": 1000.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

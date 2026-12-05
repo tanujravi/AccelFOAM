@@ -1,0 +1,43 @@
+{
+ "refinement:pitzDaily": [
+  "pitzDaily_struct_L0",
+  "pitzDaily_struct_L1",
+  "pitzDaily_struct_L2",
+  "pitzDaily_unstruct_L1",
+  "pitzDaily_unstruct_L2"
+ ],
+ "variants:pitzDaily_struct": [
+  "pitzDaily_struct_L1",
+  "pitzDaily_struct_L1_j0.1s1",
+  "pitzDaily_struct_L1_j0.2s1",
+  "pitzDaily_struct_L1_j0.2s2",
+  "pitzDaily_struct_L1_vRe0.5",
+  "pitzDaily_struct_L1_vRe2",
+  "pitzDaily_struct_L1_vgrade0.33",
+  "pitzDaily_struct_L1_vgrade3",
+  "pitzDaily_struct_L1_vinitPot"
+ ],
+ "variants:pitzDaily_unstruct": [
+  "pitzDaily_unstruct_L1",
+  "pitzDaily_unstruct_L1_j0.1s1",
+  "pitzDaily_unstruct_L1_j0.2s1",
+  "pitzDaily_unstruct_L1_j0.2s2"
+ ],
+ "refinement:squareBend": [
+  "squareBend_struct_L0",
+  "squareBend_struct_L1",
+  "squareBend_struct_L2",
+  "squareBend_unstruct_L1"
+ ],
+ "variants:squareBend_struct": [
+  "squareBend_struct_L1",
+  "squareBend_struct_L1_j0.1s1",
+  "squareBend_struct_L1_j0.2s1",
+  "squareBend_struct_L1_j0.2s2"
+ ],
+ "variants:squareBend_unstruct": [
+  "squareBend_unstruct_L1",
+  "squareBend_unstruct_L1_j0.05s1",
+  "squareBend_unstruct_L1_j0.05s2"
+ ]
+}

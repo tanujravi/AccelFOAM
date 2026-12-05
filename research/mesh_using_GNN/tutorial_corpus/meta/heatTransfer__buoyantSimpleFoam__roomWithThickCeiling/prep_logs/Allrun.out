@@ -1,0 +1,4 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__roomWithThickCeiling
+Running changeDictionary on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__roomWithThickCeiling
+Running buoyantSimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__buoyantSimpleFoam__roomWithThickCeiling

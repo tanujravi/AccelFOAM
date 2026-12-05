@@ -1,0 +1,60 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/mixerVessel2D",
+ "case_id": "compressible__rhoPimpleFoam__RAS__mixerVessel2D",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "shipped p block sets ['nCellsInCoarsestLevel']; the reference run uses stock values for these (the shipped anchor does not)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.39478303701616824,
+  "steps": [
+   "blockMesh",
+   "rhoPimpleFoam"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoPimpleFoam__RAS__mixerVessel2D/rhoPimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 3072,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-6",
+   "relTol": "0.05",
+   "smoother": "GaussSeidel",
+   "nCellsInCoarsestLevel": "20"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.01",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 0.1,
+  "startTime": 0.0,
+  "endTime": 0.1
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

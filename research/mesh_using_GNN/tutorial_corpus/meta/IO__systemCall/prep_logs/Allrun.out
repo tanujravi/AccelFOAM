@@ -1,0 +1,4 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/IO__systemCall
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/IO__systemCall
+Restore 0/ from 0.orig/  [processor dirs]
+Running simpleFoam (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/IO__systemCall 

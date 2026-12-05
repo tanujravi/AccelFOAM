@@ -1,0 +1,69 @@
+{
+ "tutorial": "incompressible/simpleFoam/pitzDaily",
+ "case_id": "incompressible__simpleFoam__pitzDaily__unstruct",
+ "application": "simpleFoam",
+ "field": "p",
+ "steady": "steady",
+ "dim": "2D",
+ "regions": [],
+ "n_cells": 13022,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-06",
+   "relTol": "0.1",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 2000.0,
+  "startTime": 0.0,
+  "endTime": 2000.0
+ },
+ "criterion": "residualControl",
+ "n_procs": 1,
+ "status": "ok",
+ "notes": [],
+ "unstruct": {
+  "base_case_id": "incompressible__simpleFoam__pitzDaily",
+  "n_target": 12225,
+  "bl_first": 0.000420267619999999,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "2D",
+  "iterations": [
+   {
+    "h": 0.0016525840705941986,
+    "ok": true,
+    "error": null,
+    "n_cells": 13022,
+    "layers": null
+   }
+  ],
+  "quality": {
+   "max_non_ortho": 69.0316,
+   "max_skewness": 2.29739,
+   "failed_checks": 0
+  },
+  "h": 0.0016525840705941986
+ }
+}

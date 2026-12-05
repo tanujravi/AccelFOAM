@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__reactingFoam__RAS__membrane",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 18632,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 14.631816072040237,
+ "default_p_solve_s": 2.63736,
+ "p_solve_share": 0.18076490747087048,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.0756779506779506,
+  "FDIC": 1.8212075712075713,
+  "symGaussSeidel": 1.7566581733248396,
+  "shipped": 1.506938756938757
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.10729998452829509,
+ "keep_functions": false,
+ "status": "campaign"
+}

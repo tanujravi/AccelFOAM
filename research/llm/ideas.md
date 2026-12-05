@@ -78,6 +78,48 @@ otherwise be lost — a user who asks for one lever and gets exactly one lever h
 no way of finding out that the answer was compromised by the constraint they
 imposed.
 
+## Status: built
+
+The dispatcher described above is implemented as of now.
+
+- `src/accelfoam_tools/` — the domain. Nine tools, each declaring its own cost
+  tier. Imports no agent code, so the same tools work from a script, a notebook
+  or an MCP server.
+- `src/harness/` — the agent shell: loop, transport, UI, and the cost gate.
+
+Three things were learned in the building that this note did not anticipate.
+
+**Dispatch alone was not enough to keep §3.** The prompt says "do not run BO on
+the user's case", and a model will mostly comply — but "mostly" is not a
+contract. Cost tiers make it structural: `bo_campaign` and `run_case` return a
+*denial*, not an approval prompt, until the user unlocks them. The distinction
+matters because an approval prompt arriving after a confident model turn gets a
+reflexive yes. Tested against a live model: asked for a 200-trial campaign, it
+refused before attempting the call, gave the unlock command, and said it would
+not route around the lock via bash.
+
+**The front-end needs its own invariants, not just routing.** Two real defects
+surfaced that no amount of good routing would have caught, because both are
+properties of the *case*, not the request:
+
+- `pMatrixDump/` is generated from the initial field. Edit `0/U` afterwards and
+  it still loads and still yields a confident recommendation — about a case that
+  no longer exists. Now checked by mtime every turn.
+- The training corpus is all `tolerance=1e-6`. A case shipping `1e-10` would have
+  had its tolerance silently rewritten to the corpus default, reading as a large
+  speedup that was partly just a looser convergence criterion. Now surfaced, and
+  the case's own value is preserved.
+
+This is an argument for the front-end owning *state* as well as routing, and it
+is the main thing a general-purpose agent harness would not give for free.
+
+**Every recommendation should be recorded as a structured event.** Prose in a
+transcript cannot be aggregated. A ledger of `recommended -> applied -> measured`
+yields the abstention rate, how often users take the advice, and — where a real
+run closes a loop — prediction error on cases the checkpoint never saw. That is
+the §9.1 evaluation, collected as a side effect of ordinary use rather than as a
+separate experiment.
+
 ## What the dispatch targets are — deliberately open
 
 This note does **not** settle what sits behind the dispatcher. The targets could

@@ -1,0 +1,209 @@
+[pitzDaily_struct_L1] anchor set (6 configs)
+  anchor 0: GaussSeidel_td_rd_c10_pre0x1m4_post2x1m4_fin2_ca 8.8800s
+  anchor 1: DIC_td_rd_c10_pre0x1m4_post2x1m4_fin2_cache1_int 8.2300s
+  anchor 2: symGaussSeidel_td_rd_c10_pre0x1m4_post2x1m4_fin2 8.9400s
+  anchor 3: DIC_td_rd_c200_pre0x1m4_post2x1m4_fin2_cache1_in 13.9500s
+  anchor 4: GaussSeidel_td_r0.01_c10_pre0x1m4_post2x1m4_fin2 12.3800s
+  anchor 5: GaussSeidel_td_r0.3_c10_pre0x1m4_post2x1m4_fin2_ 9.3000s
+  noise 0: 10.97
+  noise 1: 10.13
+  noise 2: 8.9
+  noise 3: 9.07
+[pitzDaily_struct_L1] default over 5 runs: median 9.0700s, range 23.0%
+[pitzDaily_struct_L1] default execution_time = 9.0700s
+  panel  0: DICGaussSeidel_t8.36e-06_r0.0762_c17_pre3x2m8_po rel=1.247
+  panel  1: GaussSeidel_t1.55e-07_r0.00569_c3_pre4x2m8_post3 rel=4.578
+  panel  2: DICGaussSeidel_t3.79e-07_r0.0143_c854_pre2x1m3_p rel=2.037
+  panel  3: DIC_t8.74e-08_r0.0913_c8_pre1x1m6_post4x2m4_fin2 rel=1.185
+  panel  4: GaussSeidel_t1.11e-08_r0.26_c201_pre0x0m6_post0x rel=1.814
+  panel  5: GaussSeidel_t6.89e-07_r0.0272_c263_pre3x0m5_post rel=2.246
+  panel  6: DIC_t1.5e-08_r0.031_c12_pre1x2m7_post2x1m6_fin2_ rel=1.534
+  panel  7: symGaussSeidel_t9.99e-05_r0.16_c9_pre4x2m7_post1 rel=1.131
+  panel  8: FDIC_t4.05e-08_r0.0042_c38_pre2x2m2_post4x2m7_fi rel=1.635
+  panel  9: FDIC_t1.49e-05_r0.0205_c76_pre2x1m6_post1x0m5_fi rel=1.266
+  panel 10: GaussSeidel_t1.75e-06_r0.384_c60_pre1x0m2_post3x rel=1.001
+  panel 11: GaussSeidel_t5.32e-08_r0.00747_c6_pre0x2m3_post1 rel=1.576
+  panel 12: symGaussSeidel_t4.24e-06_r0.097_c289_pre4x1m3_po rel=2.012
+  panel 13: DIC_t4.95e-07_r0.282_c5_pre4x0m4_post0x0m4_fin1_ rel=1.014
+  panel 14: FDIC_t3.14e-06_r0.0629_c414_pre1x1m8_post3x1m4_f rel=1.394
+  panel 15: FDIC_t2.25e-08_r0.00102_c2_pre0x2m2_post1x1m7_fi rel=1.448
+  panel 16: DICGaussSeidel_t8.91e-07_r0.00181_c4_pre0x0m1_po rel=1.900
+  panel 17: symGaussSeidel_t2.55e-05_r0.0371_c32_pre0x1m3_po rel=1.688
+  panel 18: symGaussSeidel_t4.73e-06_r0.0477_c27_pre3x1m5_po rel=1.861
+  panel 19: DIC_t7.4e-08_r0.133_c468_pre2x0m4_post4x1m5_fin3 rel=1.313
+  panel 20: FDIC_t1.66e-05_r0.416_c5_pre4x0m4_post0x2m3_fin4 rel=1.043
+  panel 21: DICGaussSeidel_t2.22e-07_r0.00273_c542_pre0x2m7_ rel=1.612
+  panel 22: GaussSeidel_t3.01e-05_r0.00225_c136_pre1x1m1_pos rel=2.367
+  panel 23: symGaussSeidel_t7.08e-05_r0.00144_c93_pre3x1m1_p rel=1.718
+  panel 24: DICGaussSeidel_t9.18e-06_r0.0178_c700_pre1x0m5_p FAILED(killed by SIGFPE (returncode -8))
+  panel 25: symGaussSeidel_t5.4e-05_r0.0084_c184_pre4x0m5_po rel=1.856
+  panel 26: DICGaussSeidel_t2.05e-06_r0.00339_c15_pre3x0m1_p rel=3.398
+  panel 27: FDIC_t2.1e-07_r0.202_c109_pre3x1m4_post1x0m2_fin FAILED(killed by SIGFPE (returncode -8))
+  panel 28: DIC_t2.67e-08_r0.0116_c21_pre2x2m6_post3x1m2_fin rel=1.911
+  panel 29: DIC_t1.21e-06_r0.00477_c49_pre2x2m2_post0x2m6_fi rel=1.309
+  trial   0: symGaussSeidel_t3.83e-06_r0.0152_c18_pre3x1m5_po 24.6400s  rel=2.717
+  trial   1: FDIC_t1.22e-06_r0.0132_c29_pre2x0m5_post3x1m8_fi 12.6400s  rel=1.394
+  trial   2: DIC_t9.5e-08_r0.00269_c4_pre0x1m7_post0x2m1_fin4 29.2600s  rel=3.226
+  trial   3: FDIC_t1.88e-07_r0.0633_c10_pre0x1m1_post4x0m6_fi 11.0000s  rel=1.213
+  trial   4: symGaussSeidel_t1.55e-07_r0.157_c66_pre4x2m6_pos 13.5300s  rel=1.492
+  trial   5: symGaussSeidel_t1.68e-05_r0.0794_c156_pre4x0m7_p 11.5300s  rel=1.271
+  trial   6: DIC_t2.75e-07_r0.0934_c2_pre0x0m7_post1x1m8_fin3 9.2200s  rel=1.017
+  trial   7: GaussSeidel_t1.71e-08_r0.0149_c17_pre0x0m1_post3 13.8600s  rel=1.528
+  trial   8: symGaussSeidel_t8.38e-06_r0.00485_c2_pre1x1m3_po 34.3700s  rel=3.789
+  trial   9: DICGaussSeidel_t9.19e-08_r0.00187_c117_pre3x0m5_ 30.3000s  rel=3.341
+  trial  10: symGaussSeidel_t1.13e-08_r0.00865_c34_pre2x1m3_p 25.3000s  rel=2.789
+  trial  11: GaussSeidel_t3.39e-08_r0.00139_c225_pre0x0m1_pos 19.7600s  rel=2.179
+  trial  12: DIC_t3.13e-07_r0.0385_c5_pre2x0m7_post0x1m3_fin3 13.7600s  rel=1.517
+  trial  13: symGaussSeidel_t4.13e-05_r0.0728_c206_pre3x0m2_p 12.4900s  rel=1.377
+  trial  14: symGaussSeidel_t5.51e-08_r0.0121_c701_pre4x1m3_p 74.8700s  rel=8.255
+  trial  15: FDIC_t4.33e-07_r0.00275_c934_pre0x2m3_post1x1m2_ 600.7800s  rel=66.238
+  trial  16: DIC_t2.48e-07_r0.158_c539_pre1x2m2_post0x2m2_fin 64.0900s  rel=7.066
+  trial  17: GaussSeidel_t2.27e-05_r0.00438_c93_pre4x2m7_post 27.1500s  rel=2.993
+  trial  18: GaussSeidel_t1.06e-06_r0.00688_c198_pre1x2m7_pos 21.5800s  rel=2.379
+  trial  19: DIC_t1.32e-08_r0.0826_c47_pre4x0m4_post0x1m5_fin 12.2300s  rel=1.348
+  trial  20: DIC_t1.2e-06_r0.0746_c22_pre3x2m5_post0x2m7_fin3 10.1200s  rel=1.116
+  trial  21: DICGaussSeidel_t4.38e-08_r0.247_c4_pre3x1m1_post FAILED (killed by SIGFPE (returncode -8)) -> penalty
+  trial  22: symGaussSeidel_t8.28e-05_r0.00296_c2_pre3x1m3_po 16.2000s  rel=1.786
+  trial  23: GaussSeidel_t1.78e-08_r0.0045_c229_pre4x0m1_post 24.8200s  rel=2.736
+  drift after trial 24: default rel=1.007
+  trial  24: GaussSeidel_t4.74e-08_r0.209_c3_pre2x2m4_post4x0 11.5800s  rel=1.277
+  trial  25: DICGaussSeidel_t8.04e-06_r0.0281_c21_pre1x0m6_po 13.5800s  rel=1.497
+  trial  26: GaussSeidel_t2.35e-05_r0.0102_c3_pre1x0m3_post0x 12.4800s  rel=1.376
+  trial  27: DIC_t1.01e-06_r0.0104_c38_pre3x0m5_post0x0m1_fin 10.4600s  rel=1.153
+  trial  28: GaussSeidel_t1.21e-06_r0.00526_c2_pre1x0m7_post2 28.6200s  rel=3.155
+  trial  29: DICGaussSeidel_t6.49e-07_r0.0215_c4_pre2x2m7_pos 11.2400s  rel=1.239
+  trial  30: GaussSeidel_t8.58e-07_r0.00128_c17_pre4x2m8_post 30.3300s  rel=3.344
+  trial  31: symGaussSeidel_t5.03e-07_r0.00148_c6_pre4x2m2_po 23.4800s  rel=2.589
+  trial  32: DIC_t5.98e-06_r0.303_c35_pre0x1m8_post4x0m3_fin3 8.5500s  rel=0.943
+  trial  33: FDIC_t1.52e-05_r0.00851_c4_pre4x1m4_post2x1m5_fi 17.2700s  rel=1.904
+  trial  34: DICGaussSeidel_t2.18e-07_r0.00297_c2_pre4x0m7_po 15.2500s  rel=1.681
+  trial  35: GaussSeidel_t4.1e-05_r0.00131_c33_pre4x0m2_post1 16.2000s  rel=1.786
+  trial  36: DICGaussSeidel_t1.46e-07_r0.00306_c45_pre4x2m2_p 16.4300s  rel=1.811
+  trial  37: DICGaussSeidel_t1.38e-06_r0.00607_c601_pre4x2m5_ 23.6600s  rel=2.609
+  trial  38: DICGaussSeidel_t1.33e-08_r0.00403_c3_pre1x1m1_po 28.9300s  rel=3.190
+  trial  39: DICGaussSeidel_t7.69e-07_r0.00153_c161_pre1x0m3_ 23.7100s  rel=2.614
+  trial  40: DIC_t9.99e-07_r0.0687_c10_pre0x0m8_post2x1m8_fin 9.1200s  rel=1.006
+  trial  41: DIC_t8.21e-07_r0.342_c4_pre0x1m7_post2x1m8_fin2_ 8.4600s  rel=0.933
+  trial  42: DIC_t3.62e-07_r0.0804_c2_pre0x0m8_post2x1m7_fin2 8.7600s  rel=0.966
+  trial  43: DIC_t5.72e-07_r0.0877_c2_pre0x0m8_post2x1m7_fin3 8.9200s  rel=0.983
+  trial  44: DIC_t7.5e-07_r0.262_c4_pre1x1m8_post2x1m8_fin2_c 9.1600s  rel=1.010
+  trial  45: DIC_t5.36e-07_r0.173_c4_pre0x1m7_post2x1m8_fin2_ 8.7100s  rel=0.960
+  trial  46: DIC_t1.35e-06_r0.181_c4_pre0x0m7_post2x1m5_fin3_ 8.6900s  rel=0.958
+  trial  47: DIC_t1.8e-07_r0.286_c7_pre0x1m7_post2x1m7_fin4_c 8.5300s  rel=0.940
+  trial  48: DIC_t1.56e-06_r0.205_c3_pre0x1m7_post2x1m8_fin1_ 8.6000s  rel=0.948
+  drift after trial 49: default rel=0.958
+  trial  49: DIC_t4.63e-06_r0.338_c5_pre0x1m7_post2x2m8_fin2_ 8.3600s  rel=0.922
+  trial  50: DIC_t1.34e-06_r0.407_c10_pre0x1m7_post2x1m8_fin4 8.4400s  rel=0.931
+  trial  51: DIC_t2.82e-06_r0.139_c5_pre0x1m7_post2x1m8_fin4_ 8.9900s  rel=0.991
+  trial  52: DIC_t2.4e-06_r0.295_c9_pre0x1m6_post2x1m8_fin3_c 8.4000s  rel=0.926
+  trial  53: DIC_t4.94e-07_r0.339_c6_pre0x1m6_post2x2m8_fin2_ 8.4000s  rel=0.926
+  trial  54: DIC_t1.26e-06_r0.377_c13_pre0x1m7_post3x1m8_fin4 8.5700s  rel=0.945
+  trial  55: DIC_t1.68e-06_r0.393_c8_pre0x1m7_post1x1m8_fin2_ 8.2200s  rel=0.906
+  trial  56: DIC_t2.6e-06_r0.255_c4_pre0x1m7_post1x1m8_fin2_c 8.6800s  rel=0.957
+  trial  57: DIC_t2.3e-06_r0.2_c5_pre0x1m7_post2x2m8_fin2_cac 8.7200s  rel=0.961
+  trial  58: DIC_t9.28e-07_r0.219_c13_pre0x1m7_post3x1m8_fin3 8.5200s  rel=0.939
+  trial  59: DIC_t6.31e-07_r0.152_c11_pre0x1m7_post2x1m8_fin2 8.7500s  rel=0.965
+  trial  60: DIC_t3.51e-06_r0.304_c4_pre0x1m5_post2x1m8_fin2_ 8.1600s  rel=0.900
+  trial  61: DIC_t1.32e-06_r0.467_c8_pre0x1m7_post3x1m7_fin2_ 8.5400s  rel=0.942
+  trial  62: DIC_t1.61e-06_r0.133_c7_pre0x1m7_post1x1m7_fin2_ 8.7000s  rel=0.959
+  trial  63: DIC_t2.98e-06_r0.381_c5_pre1x1m6_post1x1m7_fin2_ 9.1500s  rel=1.009
+  trial  64: GaussSeidel_t3.27e-06_r0.344_c7_pre0x1m6_post2x1 8.5400s  rel=0.942
+  trial  65: DIC_t5.1e-07_r0.279_c17_pre0x1m7_post2x1m8_fin3_ 8.3900s  rel=0.925
+  trial  66: DIC_t6.55e-07_r0.297_c12_pre0x1m7_post0x1m8_fin2 8.3500s  rel=0.921
+  trial  67: DIC_t8.27e-06_r0.484_c20_pre0x1m5_post2x1m7_fin2 8.2900s  rel=0.914
+  trial  68: DIC_t7.67e-06_r0.388_c25_pre0x1m4_post2x1m7_fin1 7.9300s  rel=0.874
+  trial  69: DIC_t5.3e-06_r0.429_c10_pre0x1m8_post1x1m8_fin2_ 8.2100s  rel=0.905
+  trial  70: DIC_t1.22e-06_r0.212_c15_pre0x1m7_post1x1m8_fin2 8.7100s  rel=0.960
+  trial  71: DIC_t1.25e-05_r0.355_c29_pre0x1m5_post2x1m7_fin1 8.4800s  rel=0.935
+  trial  72: DIC_t9.18e-07_r0.182_c5_pre0x1m8_post0x1m8_fin2_ 8.6000s  rel=0.948
+  trial  73: DIC_t5.7e-06_r0.27_c4_pre0x1m8_post0x1m7_fin2_ca 8.2600s  rel=0.911
+  drift after trial 74: default rel=0.949
+  trial  74: DIC_t1.81e-06_r0.331_c8_pre0x1m5_post0x1m8_fin2_ 8.2400s  rel=0.908
+  trial  75: DIC_t5.4e-06_r0.29_c2_pre0x1m8_post0x1m7_fin2_ca 8.4100s  rel=0.927
+  trial  76: DIC_t1.17e-05_r0.283_c21_pre0x1m8_post1x1m8_fin2 8.2100s  rel=0.905
+  trial  77: DIC_t4.82e-06_r0.25_c23_pre0x1m8_post1x1m8_fin2_ 8.2700s  rel=0.912
+  trial  78: DIC_t4.97e-06_r0.153_c3_pre0x1m5_post2x1m8_fin2_ 8.4800s  rel=0.935
+  trial  79: DIC_t8.82e-06_r0.252_c19_pre0x1m8_post1x1m7_fin2 8.5500s  rel=0.943
+  trial  80: DIC_t7.57e-06_r0.117_c3_pre0x1m7_post0x1m7_fin2_ 8.7200s  rel=0.961
+  trial  81: DIC_t3.96e-06_r0.485_c4_pre0x1m8_post1x1m8_fin2_ 8.1200s  rel=0.895
+  trial  82: DIC_t2.16e-06_r0.318_c7_pre0x1m8_post0x1m8_fin2_ 8.4300s  rel=0.929
+  trial  83: DIC_t8.49e-06_r0.447_c19_pre0x1m7_post1x1m8_fin3 8.3900s  rel=0.925
+  trial  84: DIC_t2.28e-06_r0.255_c29_pre0x1m7_post1x1m7_fin2 7.8100s  rel=0.861
+  trial  85: DIC_t8.56e-07_r0.345_c10_pre0x1m8_post1x1m7_fin2 8.1000s  rel=0.893
+  trial  86: GaussSeidel_t8.87e-06_r0.394_c5_pre0x1m8_post1x1 8.1600s  rel=0.900
+  trial  87: DIC_t2.03e-06_r0.304_c11_pre0x1m8_post1x1m8_fin2 7.9100s  rel=0.872
+  trial  88: GaussSeidel_t6.43e-06_r0.315_c2_pre0x1m8_post1x1 8.2600s  rel=0.911
+  trial  89: DIC_t4.28e-06_r0.445_c4_pre0x1m8_post1x1m8_fin2_ 7.8300s  rel=0.863
+  trial  90: DIC_t3.11e-06_r0.46_c5_pre0x1m8_post1x1m8_fin2_c 7.6100s  rel=0.839
+  trial  91: DIC_t9.2e-07_r0.481_c5_pre0x1m8_post1x1m7_fin2_c 7.9500s  rel=0.877
+  trial  92: DIC_t1.53e-06_r0.313_c3_pre0x1m8_post1x1m8_fin2_ 7.7300s  rel=0.852
+  trial  93: FDIC_t1.04e-06_r0.384_c4_pre0x1m8_post1x1m8_fin2 7.4300s  rel=0.819
+  trial  94: DIC_t3.98e-06_r0.358_c5_pre0x1m8_post1x1m7_fin2_ 8.2600s  rel=0.911
+  trial  95: DIC_t1.57e-06_r0.224_c5_pre0x1m8_post1x1m8_fin2_ 8.6800s  rel=0.957
+  trial  96: DIC_t5.15e-06_r0.413_c7_pre1x1m8_post1x1m8_fin2_ 9.3200s  rel=1.028
+  trial  97: DIC_t1.54e-06_r0.464_c2_pre0x1m8_post1x1m8_fin2_ 8.1100s  rel=0.894
+  trial  98: DIC_t1.51e-06_r0.296_c2_pre0x1m8_post1x1m8_fin2_ 7.9800s  rel=0.880
+  drift after trial 99: default rel=0.944
+  trial  99: DIC_t8.47e-07_r0.346_c4_pre0x1m8_post1x1m8_fin2_ 8.1400s  rel=0.897
+  trial 100: DIC_t1.63e-06_r0.359_c10_pre0x1m8_post1x1m7_fin2 8.0600s  rel=0.889
+  trial 101: DIC_t9.36e-07_r0.483_c3_pre0x1m8_post1x1m7_fin2_ 7.8900s  rel=0.870
+  trial 102: DIC_t1.58e-06_r0.348_c3_pre0x1m7_post1x1m7_fin2_ 8.0500s  rel=0.888
+  trial 103: DIC_t8.42e-07_r0.255_c2_pre0x1m7_post1x1m8_fin2_ 7.9000s  rel=0.871
+  trial 104: DIC_t7.67e-07_r0.254_c6_pre0x1m8_post1x1m7_fin2_ 7.8100s  rel=0.861
+  trial 105: DIC_t1.19e-06_r0.392_c3_pre0x1m8_post1x1m7_fin2_ 7.8300s  rel=0.863
+  trial 106: DIC_t2.13e-06_r0.229_c15_pre0x1m8_post1x1m8_fin2 8.0400s  rel=0.886
+  trial 107: FDIC_t2.2e-06_r0.233_c3_pre0x1m8_post1x1m8_fin2_ 7.8400s  rel=0.864
+  trial 108: DIC_t1.16e-06_r0.335_c3_pre0x1m8_post1x1m7_fin2_ 7.8800s  rel=0.869
+  trial 109: FDIC_t2.5e-06_r0.26_c2_pre0x1m8_post1x1m7_fin2_c 7.8100s  rel=0.861
+  trial 110: DIC_t8.7e-07_r0.201_c2_pre0x1m8_post1x1m8_fin2_c 8.0700s  rel=0.890
+  trial 111: DIC_t1.03e-06_r0.272_c3_pre0x1m8_post1x1m6_fin2_ 8.0700s  rel=0.890
+  trial 112: DIC_t4.59e-07_r0.369_c5_pre0x1m8_post1x1m7_fin2_ 7.8500s  rel=0.865
+  trial 113: FDIC_t2.79e-06_r0.164_c4_pre0x1m8_post1x1m8_fin2 7.9400s  rel=0.875
+  trial 114: DIC_t1e-06_r0.496_c2_pre0x1m8_post1x1m7_fin2_cac 7.9600s  rel=0.878
+  trial 115: DIC_t2.47e-06_r0.226_c6_pre0x1m8_post1x1m7_fin2_ 7.8600s  rel=0.867
+  trial 116: FDIC_t2.69e-06_r0.212_c2_pre0x1m8_post1x1m8_fin2 7.9800s  rel=0.880
+  trial 117: FDIC_t3.12e-06_r0.284_c5_pre0x1m8_post1x1m8_fin2 7.9600s  rel=0.878
+  trial 118: FDIC_t2.85e-06_r0.198_c5_pre0x1m8_post1x1m7_fin2 8.2800s  rel=0.913
+  trial 119: FDIC_t1.69e-06_r0.445_c3_pre0x1m7_post1x1m8_fin2 7.7200s  rel=0.851
+  trial 120: DIC_t2.92e-07_r0.246_c4_pre0x1m8_post1x1m7_fin2_ 8.2100s  rel=0.905
+  trial 121: DIC_t4.2e-06_r0.367_c7_pre0x1m7_post1x1m8_fin2_c 7.7900s  rel=0.859
+  trial 122: DIC_t1.19e-06_r0.245_c5_pre0x1m8_post1x1m7_fin2_ 7.9600s  rel=0.878
+  trial 123: DIC_t3.91e-07_r0.4_c8_pre0x1m8_post1x1m6_fin2_ca 7.6400s  rel=0.842
+  drift after trial 124: default rel=0.907
+  trial 124: DIC_t6.1e-06_r0.266_c5_pre0x1m8_post1x1m8_fin2_c 7.7700s  rel=0.857
+  trial 125: DICGaussSeidel_t1.41e-06_r0.306_c3_pre0x1m7_post 8.0400s  rel=0.886
+  trial 126: DIC_t3.07e-07_r0.45_c2_pre0x1m8_post1x1m7_fin2_c 7.9500s  rel=0.877
+  trial 127: FDIC_t2.4e-06_r0.255_c2_pre0x1m8_post1x1m6_fin2_ 7.9200s  rel=0.873
+  trial 128: DIC_t3.56e-06_r0.381_c3_pre0x1m7_post1x1m8_fin2_ 7.9300s  rel=0.874
+  trial 129: DIC_t6.22e-07_r0.46_c3_pre0x1m8_post1x1m6_fin2_c 7.9000s  rel=0.871
+  trial 130: DIC_t4.42e-06_r0.231_c10_pre0x1m6_post1x1m8_fin2 7.8000s  rel=0.860
+  trial 131: DIC_t4.41e-06_r0.358_c9_pre0x1m8_post1x1m7_fin2_ 7.8700s  rel=0.868
+  trial 132: DIC_t6.25e-06_r0.199_c5_pre0x1m8_post1x1m8_fin2_ 7.9800s  rel=0.880
+  trial 133: DIC_t8.75e-06_r0.209_c9_pre0x1m8_post1x1m8_fin2_ 7.9600s  rel=0.878
+  trial 134: DIC_t2.29e-06_r0.455_c2_pre0x1m8_post1x1m7_fin2_ 7.8600s  rel=0.867
+  trial 135: DIC_t6.19e-07_r0.404_c15_pre0x1m8_post1x1m5_fin2 7.8100s  rel=0.861
+  trial 136: DIC_t5.47e-06_r0.162_c12_pre0x1m7_post1x1m8_fin2 8.1400s  rel=0.897
+  trial 137: DIC_t1.03e-05_r0.336_c7_pre0x1m7_post1x1m8_fin2_ 7.8100s  rel=0.861
+  trial 138: DIC_t1.62e-05_r0.479_c7_pre0x1m7_post1x1m8_fin2_ 7.8500s  rel=0.865
+  trial 139: DIC_t3.02e-06_r0.432_c2_pre0x1m8_post1x1m8_fin2_ 8.1800s  rel=0.902
+  trial 140: FDIC_t1.09e-06_r0.424_c6_pre0x1m8_post1x1m8_fin2 8.0500s  rel=0.888
+  trial 141: DIC_t4.1e-06_r0.161_c10_pre0x1m8_post1x1m8_fin2_ 8.4800s  rel=0.935
+  trial 142: DIC_t5.36e-07_r0.35_c10_pre0x1m8_post1x1m5_fin2_ 7.9200s  rel=0.873
+  trial 143: DIC_t5.49e-06_r0.251_c8_pre0x1m7_post1x1m8_fin2_ 7.8600s  rel=0.867
+  trial 144: DIC_t7.27e-06_r0.499_c6_pre0x1m7_post1x1m8_fin2_ 8.1600s  rel=0.900
+  trial 145: DIC_t1.19e-05_r0.228_c6_pre0x1m7_post1x1m8_fin2_ 8.4700s  rel=0.934
+  trial 146: DIC_t5.71e-06_r0.239_c4_pre0x1m7_post1x1m8_fin2_ 8.3400s  rel=0.920
+  trial 147: DIC_t9.31e-06_r0.453_c11_pre0x1m7_post1x1m8_fin2 7.8700s  rel=0.868
+  trial 148: FDIC_t1.11e-06_r0.18_c3_pre0x1m7_post1x1m7_fin2_ 8.2100s  rel=0.905
+  drift after trial 149: default rel=0.942
+  trial 149: DIC_t9.39e-07_r0.232_c8_pre0x1m8_post1x1m5_fin2_ 8.1300s  rel=0.896
+
+[pitzDaily_struct_L1] BEST rel=0.819  {'smoother': 'FDIC', 'tolerance': 1.0428510738497607e-06, 'relTol': 0.3838862623034897, 'cacheAgglomeration': False, 'nCellsInCoarsestLevel': 4, 'nPreSweeps': 0, 'preSweepsLevelMultiplier': 1, 'maxPreSweeps': 8, 'nPostSweeps': 1, 'postSweepsLevelMultiplier': 1, 'maxPostSweeps': 8, 'nFinestSweeps': 2, 'interpolateCorrection': False, 'scaleCorrection': True, 'directSolveCoarsest': False, 'solverCoarsest': 'PBiCGStab', 'preconditionerCoarsest': 'FDIC', 'toleranceCoarsest': 4.579567340351813e-10, 'relTolCoarsest': 0.003422553146655897}
+
+======================================================================
+CAMPAIGN SUMMARY
+======================================================================
+  pitzDaily_struct_L1          default=  9.0700s best_rel=0.819
+
+Do different cases prefer different configs?
+  pitzDaily_struct_L1          {'smoother': 'FDIC', 'tolerance': 1.0428510738497607e-06, 'relTol': 0.3838862623034897, 'cacheAgglomeration': False, 'nCellsInCoarsestLevel': 4, 'nPreSweeps': 0, 'preSweepsLevelMultiplier': 1, 'maxPreSweeps': 8, 'nPostSweeps': 1, 'postSweepsLevelMultiplier': 1, 'maxPostSweeps': 8, 'nFinestSweeps': 2, 'interpolateCorrection': False, 'scaleCorrection': True, 'directSolveCoarsest': False, 'solverCoarsest': 'PBiCGStab', 'preconditionerCoarsest': 'FDIC', 'toleranceCoarsest': 4.579567340351813e-10, 'relTolCoarsest': 0.003422553146655897}

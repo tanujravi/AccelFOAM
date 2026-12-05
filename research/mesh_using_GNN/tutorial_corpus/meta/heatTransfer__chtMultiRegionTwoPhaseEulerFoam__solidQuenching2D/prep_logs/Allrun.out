@@ -1,0 +1,7 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionTwoPhaseEulerFoam__solidQuenching2D
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionTwoPhaseEulerFoam__solidQuenching2D
+Restore 0/ from 0.orig/
+Running splitMeshRegions on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionTwoPhaseEulerFoam__solidQuenching2D
+Running setFields on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionTwoPhaseEulerFoam__solidQuenching2D
+End
+Running chtMultiRegionTwoPhaseEulerFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionTwoPhaseEulerFoam__solidQuenching2D

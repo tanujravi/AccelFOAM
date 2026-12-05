@@ -1,0 +1,6 @@
+Restore 0/ from 0.orig/
+Running chemkinToFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__DLR_A_LTS
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__DLR_A_LTS
+Running setFields on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__DLR_A_LTS
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__DLR_A_LTS
+Running reactingFoam (6 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__DLR_A_LTS 

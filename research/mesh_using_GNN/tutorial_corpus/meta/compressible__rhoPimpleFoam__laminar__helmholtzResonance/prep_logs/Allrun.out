@@ -1,0 +1,5 @@
+Restore 0/ from 0.orig/
+Cloning resolved case from .
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoPimpleFoam__laminar__helmholtzResonance/resolved
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoPimpleFoam__laminar__helmholtzResonance/resolved
+Running rhoPimpleFoam (4 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoPimpleFoam__laminar__helmholtzResonance/resolved 

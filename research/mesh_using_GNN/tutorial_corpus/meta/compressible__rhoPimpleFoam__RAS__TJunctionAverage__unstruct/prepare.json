@@ -1,0 +1,145 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/TJunctionAverage",
+ "case_id": "compressible__rhoPimpleFoam__RAS__TJunctionAverage__unstruct",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 4220,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-08",
+   "relTol": "0.01",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 1.0,
+  "startTime": 0.0,
+  "endTime": 1.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "ok",
+ "notes": [
+  "default diverged with tutorial settings: robust level 1 (>= 1 non-orth correctors, limited corrected 0.5)",
+  "default diverged with tutorial settings: robust level 2 (>= 2 non-orth correctors, limited corrected 0.33)"
+ ],
+ "unstruct": {
+  "base_case_id": "compressible__rhoPimpleFoam__RAS__TJunctionAverage",
+  "n_target": 3875,
+  "bl_first": 0.003999999999999997,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "3D",
+  "iterations": [
+   {
+    "h": 0.00726848237132856,
+    "ok": true,
+    "error": null,
+    "n_cells": 13821,
+    "layers": [
+     {
+      "patch": "defaultFaces",
+      "faces": 2932,
+      "avg_layers": 2.97,
+      "thickness_m": 0.00684,
+      "thickness_pct": 47.0
+     }
+    ]
+   },
+   {
+    "h": 0.011105369034036552,
+    "ok": true,
+    "error": null,
+    "n_cells": 7691,
+    "layers": [
+     {
+      "patch": "defaultFaces",
+      "faces": 1736,
+      "avg_layers": 2.93,
+      "thickness_m": 0.00644,
+      "thickness_pct": 44.2
+     }
+    ]
+   },
+   {
+    "h": 0.01395629143084074,
+    "ok": true,
+    "error": null,
+    "n_cells": 5080,
+    "layers": [
+     {
+      "patch": "defaultFaces",
+      "faces": 1160,
+      "avg_layers": 2.94,
+      "thickness_m": 0.00668,
+      "thickness_pct": 45.9
+     }
+    ]
+   },
+   {
+    "h": 0.015274512731636663,
+    "ok": true,
+    "error": null,
+    "n_cells": 4501,
+    "layers": [
+     {
+      "patch": "defaultFaces",
+      "faces": 1040,
+      "avg_layers": 2.9,
+      "thickness_m": 0.0067,
+      "thickness_pct": 46.0
+     }
+    ]
+   },
+   {
+    "h": 0.016056336705784064,
+    "ok": true,
+    "error": null,
+    "n_cells": 4220,
+    "layers": [
+     {
+      "patch": "defaultFaces",
+      "faces": 962,
+      "avg_layers": 2.98,
+      "thickness_m": 0.00696,
+      "thickness_pct": 47.8
+     }
+    ]
+   }
+  ],
+  "quality": {
+   "max_non_ortho": 64.8695,
+   "max_skewness": 2.60207,
+   "failed_checks": 0
+  },
+  "h": 0.016056336705784064,
+  "robust": {
+   "level": 2,
+   "nNonOrthogonalCorrectors_min": 2,
+   "limiter": 0.33
+  }
+ }
+}

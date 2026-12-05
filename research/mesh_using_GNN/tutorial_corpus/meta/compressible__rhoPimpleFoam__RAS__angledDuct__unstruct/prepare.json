@@ -1,0 +1,51 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/angledDuct",
+ "case_id": "compressible__rhoPimpleFoam__RAS__angledDuct__unstruct",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 28000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-07",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "10",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 10.0,
+  "startTime": 0.0,
+  "endTime": 10.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "unsupported",
+ "notes": [
+  "zones {'cellZones': ['porosity'], 'faceZones': [], 'pointZones': []} used and no topoSetDict to rebuild them"
+ ],
+ "unstruct": {
+  "base_case_id": "compressible__rhoPimpleFoam__RAS__angledDuct"
+ }
+}

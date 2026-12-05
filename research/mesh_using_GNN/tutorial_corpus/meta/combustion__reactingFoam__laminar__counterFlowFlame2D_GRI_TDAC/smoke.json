@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__reactingFoam__laminar__counterFlowFlame2D_GRI_TDAC",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 4000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 2166.4712196559412,
+ "default_p_solve_s": 2.70811,
+ "p_solve_share": 0.0012501431051037744,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.0146116664389555,
+  "FDIC": null,
+  "symGaussSeidel": null,
+  "shipped": 1.6958579969055911
+ },
+ "slots": 9,
+ "projected_campaign_h": 15.887455610810237,
+ "keep_functions": false,
+ "status": "campaign"
+}

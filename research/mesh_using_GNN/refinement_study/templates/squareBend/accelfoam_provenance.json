@@ -1,0 +1,6 @@
+{
+  "base_case": "squareBend",
+  "axis": "none",
+  "param": null,
+  "parent": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/gamg_surrogate_test/data/step0_squareBend/case"
+}

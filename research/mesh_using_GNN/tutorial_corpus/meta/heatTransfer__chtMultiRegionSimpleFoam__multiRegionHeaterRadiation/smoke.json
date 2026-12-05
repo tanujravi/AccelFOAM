@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__chtMultiRegionSimpleFoam__multiRegionHeaterRadiation",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 2660,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 9.441709375998471,
+ "default_p_solve_s": 0.7913989,
+ "p_solve_share": 0.08419137234042554,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.2110816681701224,
+  "FDIC": 1.8204291160879806,
+  "symGaussSeidel": 1.8535915326645007,
+  "shipped": 1.118176434159815
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.06923920209065546,
+ "keep_functions": false,
+ "status": "campaign"
+}

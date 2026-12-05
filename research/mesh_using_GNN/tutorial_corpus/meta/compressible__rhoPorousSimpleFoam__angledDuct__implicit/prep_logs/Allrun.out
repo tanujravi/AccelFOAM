@@ -1,0 +1,3 @@
+Use common files for 0/, constant/ and blockMeshDict
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.stage_compressible__rhoPorousSimpleFoam__angledDuct__implicit/implicit
+Running rhoPorousSimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.stage_compressible__rhoPorousSimpleFoam__angledDuct__implicit/implicit

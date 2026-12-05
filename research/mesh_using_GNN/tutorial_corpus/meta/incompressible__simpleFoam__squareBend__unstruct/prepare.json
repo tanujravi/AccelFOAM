@@ -1,0 +1,100 @@
+{
+ "tutorial": "incompressible/simpleFoam/squareBend",
+ "case_id": "incompressible__simpleFoam__squareBend__unstruct",
+ "application": "simpleFoam",
+ "field": "p",
+ "steady": "steady",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 116028,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "smoother": "GaussSeidel",
+   "tolerance": "1e-7",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "50",
+  "writeControl": "runTime",
+  "writeInterval": 500.0,
+  "startTime": 0.0,
+  "endTime": 500.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "ok",
+ "notes": [
+  "default diverged with tutorial settings: robust level 1 (>= 1 non-orth correctors, limited corrected 0.5)",
+  "default diverged with tutorial settings: robust level 2 (>= 2 non-orth correctors, limited corrected 0.33)"
+ ],
+ "unstruct": {
+  "base_case_id": "incompressible__simpleFoam__squareBend",
+  "n_target": 112000,
+  "bl_first": 0.002500000000000001,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "3D",
+  "iterations": [
+   {
+    "h": 0.0045579107863463475,
+    "ok": true,
+    "error": null,
+    "n_cells": 150548,
+    "layers": [
+     {
+      "patch": "walls",
+      "faces": 18126,
+      "avg_layers": 3.0,
+      "thickness_m": 0.0061,
+      "thickness_pct": 67.0
+     }
+    ]
+   },
+   {
+    "h": 0.005030194865195043,
+    "ok": true,
+    "error": null,
+    "n_cells": 116028,
+    "layers": [
+     {
+      "patch": "walls",
+      "faces": 14962,
+      "avg_layers": 3.0,
+      "thickness_m": 0.00616,
+      "thickness_pct": 67.7
+     }
+    ]
+   }
+  ],
+  "quality": {
+   "max_non_ortho": 76.0672,
+   "max_skewness": 2.40167,
+   "failed_checks": 0
+  },
+  "h": 0.005030194865195043,
+  "robust": {
+   "level": 2,
+   "nNonOrthogonalCorrectors_min": 2,
+   "limiter": 0.33
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "tutorial": "compressible/rhoPimpleAdiabaticFoam/rutlandVortex2D",
+ "case_id": "compressible__rhoPimpleAdiabaticFoam__rutlandVortex2D",
+ "application": "rhoPimpleAdiabaticFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.374094262951985,
+  "steps": [
+   "blockMesh",
+   "rhoPimpleAdiabaticFoam.preProcess"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoPimpleAdiabaticFoam__rutlandVortex2D/rhoPimpleAdiabaticFoam -postProcess -dict system/preProcess"
+ },
+ "regions": [],
+ "n_cells": 90000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"(p|rho)\"",
+   "final_key_was": "\"(p|rho)Final\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-9",
+   "relTol": "0.01",
+   "minIter": "1"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 0.22528,
+  "startTime": 0.0,
+  "endTime": 0.22528
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

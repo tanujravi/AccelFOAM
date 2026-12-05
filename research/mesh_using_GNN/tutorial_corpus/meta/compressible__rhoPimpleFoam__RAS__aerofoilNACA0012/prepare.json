@@ -1,0 +1,59 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/aerofoilNACA0012",
+ "case_id": "compressible__rhoPimpleFoam__RAS__aerofoilNACA0012",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.3582936411257833,
+  "steps": [
+   "blockMesh",
+   "extrudeMesh",
+   "rhoPimpleFoam",
+   "transformPoints"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoPimpleFoam__RAS__aerofoilNACA0012/rhoPimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 16000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "smoother": "GaussSeidel",
+   "tolerance": "1e-6",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.001",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 0.15,
+  "startTime": 0.0,
+  "endTime": 0.15
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

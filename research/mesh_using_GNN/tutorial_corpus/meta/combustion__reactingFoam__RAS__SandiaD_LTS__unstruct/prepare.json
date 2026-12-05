@@ -1,0 +1,51 @@
+{
+ "tutorial": "combustion/reactingFoam/RAS/SandiaD_LTS",
+ "case_id": "combustion__reactingFoam__RAS__SandiaD_LTS__unstruct",
+ "application": "reactingFoam",
+ "field": "p",
+ "steady": "pseudo",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 5170,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-7",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "runTime",
+  "writeInterval_was": "1500",
+  "writeControl": "runTime",
+  "writeInterval": 1500.0,
+  "startTime": 0.0,
+  "endTime": 1500.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "unsupported",
+ "notes": [
+  "patch types ['wedge']"
+ ],
+ "unstruct": {
+  "base_case_id": "combustion__reactingFoam__RAS__SandiaD_LTS"
+ }
+}

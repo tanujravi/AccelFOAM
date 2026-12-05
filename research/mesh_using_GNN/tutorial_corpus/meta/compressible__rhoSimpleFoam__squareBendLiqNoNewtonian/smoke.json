@@ -1,0 +1,32 @@
+{
+ "case_id": "compressible__rhoSimpleFoam__squareBendLiqNoNewtonian",
+ "criterion": "residualControl",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 112000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 27.58524685818702,
+ "default_p_solve_s": 2.48266,
+ "p_solve_share": 0.09014742193173567,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.2708868713396115,
+  "FDIC": 2.171775434413089,
+  "symGaussSeidel": 1.827475369160497,
+  "shipped": 1.29803919989044
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.20229181029337148,
+ "keep_functions": false,
+ "status": "campaign"
+}

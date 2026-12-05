@@ -1,0 +1,59 @@
+{
+ "tutorial": "heatTransfer/buoyantSimpleFoam/hotRadiationRoomFvDOM",
+ "case_id": "heatTransfer__buoyantSimpleFoam__hotRadiationRoomFvDOM",
+ "application": "buoyantSimpleFoam",
+ "field": "p_rgh",
+ "steady": "steady",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p_rgh with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.21907002408988774,
+  "steps": [
+   "blockMesh",
+   "buoyantSimpleFoam"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_heatTransfer__buoyantSimpleFoam__hotRadiationRoomFvDOM/buoyantSimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 104000,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-06",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 1000.0,
+  "startTime": 0.0,
+  "endTime": 1000.0
+ },
+ "criterion": "residualControl",
+ "n_procs": 1
+}

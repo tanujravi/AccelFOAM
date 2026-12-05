@@ -1,0 +1,55 @@
+{
+ "tutorial": "incompressible/simpleFoam/pitzDaily",
+ "case_id": "incompressible__simpleFoam__pitzDaily",
+ "application": "simpleFoam",
+ "field": "p",
+ "steady": "steady",
+ "dim": "2D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.07427437999285758,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 12225,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": null,
+   "final_tuned": false,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": null
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-06",
+   "relTol": "0.1",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "100",
+  "writeControl": "runTime",
+  "writeInterval": 2000.0,
+  "startTime": 0.0,
+  "endTime": 2000.0
+ },
+ "criterion": "residualControl",
+ "n_procs": 1
+}

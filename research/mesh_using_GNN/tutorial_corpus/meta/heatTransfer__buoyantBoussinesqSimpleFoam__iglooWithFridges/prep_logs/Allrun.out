@@ -1,0 +1,5 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.stage_heatTransfer__buoyantBoussinesqSimpleFoam__iglooWithFridges/iglooWithFridges
+Running redistributePar (2 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.stage_heatTransfer__buoyantBoussinesqSimpleFoam__iglooWithFridges/iglooWithFridges 
+Running snappyHexMesh (2 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.stage_heatTransfer__buoyantBoussinesqSimpleFoam__iglooWithFridges/iglooWithFridges 
+Running buoyantBoussinesqSimpleFoam (2 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.stage_heatTransfer__buoyantBoussinesqSimpleFoam__iglooWithFridges/iglooWithFridges 

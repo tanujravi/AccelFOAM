@@ -1,0 +1,59 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/angledDuct",
+ "case_id": "compressible__rhoPimpleFoam__RAS__angledDuct",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.1153330598026514,
+  "steps": [
+   "blockMesh",
+   "rhoPimpleFoam"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_compressible__rhoPimpleFoam__RAS__angledDuct/rhoPimpleFoam"
+ },
+ "regions": [],
+ "n_cells": 28000,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": false,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-07",
+   "relTol": "0.01"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "10",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 10.0,
+  "startTime": 0.0,
+  "endTime": 10.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

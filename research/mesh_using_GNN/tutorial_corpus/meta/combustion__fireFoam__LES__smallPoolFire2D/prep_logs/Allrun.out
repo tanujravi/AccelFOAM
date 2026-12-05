@@ -1,0 +1,5 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__fireFoam__LES__smallPoolFire2D
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__fireFoam__LES__smallPoolFire2D
+Running createPatch on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__fireFoam__LES__smallPoolFire2D
+Running fireFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__fireFoam__LES__smallPoolFire2D

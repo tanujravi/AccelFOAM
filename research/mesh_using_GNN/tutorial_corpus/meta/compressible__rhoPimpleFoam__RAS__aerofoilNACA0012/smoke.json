@@ -1,0 +1,32 @@
+{
+ "case_id": "compressible__rhoPimpleFoam__RAS__aerofoilNACA0012",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 16000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 159.23088876600377,
+ "default_p_solve_s": 15.043334,
+ "p_solve_share": 0.09451705202312138,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.4585161773314348,
+  "FDIC": 2.1765842598455905,
+  "symGaussSeidel": 2.0417693976614495,
+  "shipped": 1.1966042899798675
+ },
+ "slots": 9,
+ "projected_campaign_h": 1.167693184284028,
+ "keep_functions": false,
+ "status": "campaign"
+}

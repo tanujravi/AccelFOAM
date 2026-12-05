@@ -1,0 +1,32 @@
+{
+ "case_id": "combustion__XiFoam__RAS__moriyoshiHomogeneous",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 2450,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 9.089906951994635,
+ "default_p_solve_s": 1.25114,
+ "p_solve_share": 0.13824751381215467,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 0.9734721933596562,
+  "FDIC": 1.4619706827373435,
+  "symGaussSeidel": 1.717121984749908,
+  "shipped": 0.6051808750419618
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.06665931764796067,
+ "keep_functions": false,
+ "status": "campaign"
+}

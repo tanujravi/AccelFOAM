@@ -1,0 +1,4 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__chokedNozzle
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__chokedNozzle
+Running reactingFoam (3 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__chokedNozzle 

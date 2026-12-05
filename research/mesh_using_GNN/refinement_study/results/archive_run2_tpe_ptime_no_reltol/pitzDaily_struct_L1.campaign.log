@@ -1,0 +1,209 @@
+[pitzDaily_struct_L1] anchor set (6 configs)
+  anchor 0: GaussSeidel_td_rd_c10_pre0x1m4_post2x1m4_fin2_ca 1.8682s
+  anchor 1: DIC_td_rd_c10_pre0x1m4_post2x1m4_fin2_cache1_int 1.1655s
+  anchor 2: symGaussSeidel_td_rd_c10_pre0x1m4_post2x1m4_fin2 2.2508s
+  anchor 3: DIC_td_rd_c200_pre0x1m4_post2x1m4_fin2_cache1_in 6.4581s
+  anchor 4: FDIC_td_rd_c10_pre0x1m4_post2x1m4_fin2_cache1_in 1.1750s
+  anchor 5: GaussSeidel_td_rd_c100_pre0x1m4_post2x1m4_fin2_c 1.8360s
+  noise 0: 1.86063
+  noise 1: 1.85738
+  noise 2: 1.89155
+  noise 3: 1.88059
+[pitzDaily_struct_L1] default over 5 runs: median 1.8682s, range 1.8%
+[pitzDaily_struct_L1] default p_solve_time = 1.8682s
+  panel  0: DICGaussSeidel_t8.36e-06_rd_c16_pre0x2m5_post4x1 rel=2.323
+  panel  1: GaussSeidel_t1.55e-07_rd_c207_pre4x2m4_post2x1m4 rel=2.358
+  panel  2: DICGaussSeidel_t3.79e-07_rd_c5_pre2x1m3_post0x0m rel=2.582
+  panel  3: DIC_t8.74e-08_rd_c28_pre2x1m7_post2x1m1_fin3_cac rel=1.476
+  panel  4: GaussSeidel_t1.11e-08_rd_c54_pre0x1m4_post0x0m8_ rel=9.503
+  panel  5: GaussSeidel_t6.89e-07_rd_c143_pre1x0m5_post1x0m7 rel=2.998
+  panel  6: DIC_t1.5e-08_rd_c41_pre4x2m4_post3x2m3_fin2_cach rel=2.156
+  panel  7: symGaussSeidel_t9.99e-05_rd_c439_pre4x0m2_post1x rel=2.535
+  panel  8: FDIC_t4.05e-08_rd_c20_pre3x0m1_post4x0m6_fin2_ca rel=1.335
+  panel  9: FDIC_t1.49e-05_rd_c687_pre3x0m2_post3x1m6_fin1_c rel=2.757
+  panel 10: GaussSeidel_t1.75e-06_rd_c655_pre0x0m8_post1x2m5 rel=1.492
+  panel 11: GaussSeidel_t5.32e-08_rd_c354_pre2x2m8_post4x1m2 rel=4.743
+  panel 12: symGaussSeidel_t4.24e-06_rd_c61_pre2x0m8_post3x2 rel=3.689
+  panel 13: DIC_t4.95e-07_rd_c834_pre2x1m1_post4x1m2_fin3_ca rel=3.205
+  panel 14: FDIC_t3.14e-06_rd_c6_pre4x1m4_post2x1m8_fin1_cac rel=1.803
+  panel 15: FDIC_t2.25e-08_rd_c15_pre3x0m1_post1x0m1_fin3_ca rel=1.314
+  panel 16: DICGaussSeidel_t8.91e-07_rd_c84_pre3x0m3_post3x2 rel=3.098
+  panel 17: symGaussSeidel_t2.55e-05_rd_c10_pre1x0m7_post4x1 rel=1.844
+  panel 18: symGaussSeidel_t4.73e-06_rd_c4_pre0x2m6_post0x2m rel=1.449
+  panel 19: DIC_t7.4e-08_rd_c11_pre0x0m1_post0x1m5_fin1_cach rel=0.739
+  panel 20: FDIC_t1.66e-05_rd_c4_pre4x1m2_post3x1m1_fin2_cac rel=1.732
+  panel 21: DICGaussSeidel_t2.22e-07_rd_c117_pre4x1m3_post1x rel=2.881
+  panel 22: GaussSeidel_t3.01e-05_rd_c30_pre1x2m5_post2x0m3_ rel=1.411
+  panel 23: symGaussSeidel_t7.08e-05_rd_c78_pre1x2m6_post0x2 rel=3.667
+  panel 24: DICGaussSeidel_t9.18e-06_rd_c2_pre1x1m2_post4x2m rel=3.051
+  panel 25: symGaussSeidel_t5.4e-05_rd_c175_pre2x1m6_post3x0 rel=2.383
+  panel 26: DICGaussSeidel_t2.05e-06_rd_c3_pre0x1m3_post2x2m rel=1.143
+  panel 27: FDIC_t2.1e-07_rd_c358_pre3x2m6_post0x2m4_fin2_ca rel=1.225
+  panel 28: DIC_t2.67e-08_rd_c253_pre3x2m7_post2x0m6_fin1_ca rel=2.145
+  panel 29: DIC_t1.21e-06_rd_c7_pre1x2m5_post1x0m5_fin2_cach FAILED(killed by SIGFPE (returncode -8))
+  trial   0: symGaussSeidel_t3.83e-06_rd_c790_pre1x2m5_post2x 545.8770s  rel=292.200
+  trial   1: symGaussSeidel_t6.01e-05_rd_c8_pre3x1m5_post0x1m 5.7613s  rel=3.084
+  trial   2: symGaussSeidel_t2.85e-07_rd_c928_pre0x0m2_post3x 5.7119s  rel=3.057
+  trial   3: GaussSeidel_t2.98e-08_rd_c2_pre3x1m3_post2x0m5_f 6.1392s  rel=3.286
+  trial   4: DIC_t1.2e-07_rd_c8_pre2x1m5_post1x2m4_fin4_cache 2.9517s  rel=1.580
+  trial   5: FDIC_t3.77e-06_rd_c2_pre1x1m3_post3x1m2_fin2_cac 3.5321s  rel=1.891
+  trial   6: GaussSeidel_t6.54e-06_rd_c156_pre4x0m7_post0x1m1 3.5004s  rel=1.874
+  trial   7: DIC_t2.75e-07_rd_c44_pre0x0m1_post3x0m3_fin4_cac 3.1557s  rel=1.689
+  trial   8: GaussSeidel_t1.77e-07_rd_c5_pre4x2m4_post1x0m1_f 2.6431s  rel=1.415
+  trial   9: symGaussSeidel_t2.11e-05_rd_c9_pre3x0m8_post3x0m 4.5764s  rel=2.450
+  trial  10: GaussSeidel_t8.96e-07_rd_c218_pre3x2m1_post2x1m8 5.5203s  rel=2.955
+  trial  11: symGaussSeidel_t3.14e-05_rd_c83_pre0x1m2_post4x1 3.5229s  rel=1.886
+  trial  12: DIC_t1.25e-05_rd_c21_pre1x0m1_post3x0m7_fin1_cac 3.0768s  rel=1.647
+  trial  13: symGaussSeidel_t1.43e-05_rd_c237_pre3x0m3_post2x 11.0842s  rel=5.933
+  trial  14: symGaussSeidel_t1.1e-06_rd_c9_pre0x1m8_post0x2m5 2.9234s  rel=1.565
+  trial  15: DIC_t4.39e-08_rd_c30_pre2x2m4_post4x1m7_fin4_cac 3.6632s  rel=1.961
+  trial  16: DICGaussSeidel_t6.56e-07_rd_c82_pre0x0m4_post0x0 5.9991s  rel=3.211
+  trial  17: DICGaussSeidel_t4.97e-07_rd_c148_pre2x1m7_post4x 3.0646s  rel=1.640
+  trial  18: DICGaussSeidel_t4.87e-08_rd_c352_pre1x1m8_post3x 3.9078s  rel=2.092
+  trial  19: DIC_t1.22e-07_rd_c8_pre2x0m3_post2x2m3_fin4_cach 3.6712s  rel=1.965
+  trial  20: DICGaussSeidel_t3.1e-07_rd_c3_pre2x0m3_post3x0m2 4.4745s  rel=2.395
+  trial  21: GaussSeidel_t2.31e-08_rd_c86_pre4x1m2_post4x2m5_ 5.7040s  rel=3.053
+  trial  22: DIC_t3.51e-05_rd_c4_pre3x1m1_post3x0m1_fin1_cach FAILED (killed by SIGFPE (returncode -8)) -> penalty
+  trial  23: symGaussSeidel_t8.28e-05_rd_c125_pre0x1m4_post1x 2.8564s  rel=1.529
+  drift after trial 24: default rel=1.028
+  trial  24: GaussSeidel_t3.9e-08_rd_c25_pre2x2m8_post0x0m5_f 2.7162s  rel=1.454
+  trial  25: DIC_t2.11e-06_rd_c401_pre0x1m1_post2x2m4_fin4_ca 54.7452s  rel=29.304
+  trial  26: GaussSeidel_t1.91e-08_rd_c169_pre2x0m4_post2x0m1 2.8565s  rel=1.529
+  trial  27: GaussSeidel_t2.89e-07_rd_c44_pre4x1m2_post0x0m2_ 5.1730s  rel=2.769
+  trial  28: symGaussSeidel_t3.26e-05_rd_c209_pre1x1m4_post1x 6.3717s  rel=3.411
+  trial  29: DIC_t3.23e-05_rd_c8_pre1x2m4_post2x1m8_fin4_cach 2.1431s  rel=1.147
+  trial  30: DIC_t9.46e-07_rd_c4_pre2x2m7_post0x0m3_fin1_cach 2.4972s  rel=1.337
+  trial  31: GaussSeidel_t8.58e-07_rd_c21_pre1x2m6_post4x1m8_ 5.4154s  rel=2.899
+  trial  32: symGaussSeidel_t4.33e-08_rd_c171_pre3x2m4_post4x 6.2991s  rel=3.372
+  trial  33: GaussSeidel_t2.73e-07_rd_c9_pre1x1m8_post0x0m7_f 2.1643s  rel=1.159
+  trial  34: GaussSeidel_t2.91e-05_rd_c28_pre2x1m4_post4x1m4_ 4.4127s  rel=2.362
+  trial  35: GaussSeidel_t1.81e-07_rd_c35_pre4x1m7_post3x0m7_ 6.2455s  rel=3.343
+  trial  36: FDIC_t1.82e-05_rd_c4_pre1x0m3_post2x1m7_fin4_cac 3.8306s  rel=2.050
+  trial  37: DICGaussSeidel_t5.08e-08_rd_c999_pre0x1m3_post1x 537.0970s  rel=287.501
+  trial  38: symGaussSeidel_t1.07e-06_rd_c43_pre4x0m6_post2x0 3.6376s  rel=1.947
+  trial  39: symGaussSeidel_t6.23e-05_rd_c36_pre0x2m2_post2x0 6.6789s  rel=3.575
+  trial  40: GaussSeidel_t1.45e-07_rd_c7_pre2x1m6_post1x0m3_f 2.3316s  rel=1.248
+  trial  41: GaussSeidel_t1.74e-07_rd_c9_pre4x2m3_post1x0m2_f 2.4089s  rel=1.289
+  trial  42: DICGaussSeidel_t1.83e-05_rd_c3_pre1x2m8_post0x0m 2.6600s  rel=1.424
+  trial  43: GaussSeidel_t6.69e-07_rd_c9_pre2x2m3_post0x0m1_f 2.1762s  rel=1.165
+  trial  44: GaussSeidel_t5.4e-07_rd_c17_pre1x1m7_post0x0m5_f 2.6883s  rel=1.439
+  trial  45: GaussSeidel_t2.22e-07_rd_c9_pre3x1m8_post0x0m8_f 2.3269s  rel=1.246
+  trial  46: GaussSeidel_t1.73e-07_rd_c7_pre3x1m8_post0x0m8_f 2.3543s  rel=1.260
+  trial  47: GaussSeidel_t1.05e-06_rd_c15_pre1x2m2_post0x0m2_ 2.0465s  rel=1.095
+  trial  48: GaussSeidel_t1.41e-06_rd_c26_pre1x2m5_post0x0m1_ 2.1659s  rel=1.159
+  drift after trial 49: default rel=1.006
+  trial  49: GaussSeidel_t1.67e-07_rd_c24_pre2x2m2_post0x0m1_ 2.1198s  rel=1.135
+  trial  50: GaussSeidel_t1.18e-07_rd_c15_pre2x2m3_post1x1m2_ 2.3239s  rel=1.244
+  trial  51: GaussSeidel_t5.75e-07_rd_c11_pre1x2m3_post0x0m2_ 2.1108s  rel=1.130
+  trial  52: GaussSeidel_t3.32e-07_rd_c30_pre2x2m3_post1x0m1_ 2.3100s  rel=1.237
+  trial  53: GaussSeidel_t9.38e-08_rd_c20_pre2x2m3_post0x0m1_ 2.1785s  rel=1.166
+  trial  54: GaussSeidel_t7.51e-07_rd_c38_pre1x2m4_post1x0m2_ 2.1470s  rel=1.149
+  trial  55: GaussSeidel_t6.6e-08_rd_c27_pre3x2m1_post0x0m1_f 2.0461s  rel=1.095
+  trial  56: GaussSeidel_t2.16e-07_rd_c40_pre1x2m1_post0x0m2_ 2.0565s  rel=1.101
+  trial  57: GaussSeidel_t3.06e-07_rd_c12_pre1x2m3_post0x0m3_ 2.1100s  rel=1.129
+  trial  58: GaussSeidel_t4.43e-07_rd_c9_pre1x2m4_post0x0m2_f 2.1361s  rel=1.143
+  trial  59: GaussSeidel_t1.5e-08_rd_c16_pre2x2m1_post0x0m1_f 2.0588s  rel=1.102
+  trial  60: GaussSeidel_t2.57e-08_rd_c7_pre1x2m1_post1x0m2_f 2.1740s  rel=1.164
+  trial  61: GaussSeidel_t2.43e-07_rd_c19_pre2x2m1_post0x0m2_ 2.0587s  rel=1.102
+  trial  62: GaussSeidel_t1.06e-07_rd_c24_pre4x2m1_post0x0m1_ 2.0504s  rel=1.098
+  trial  63: GaussSeidel_t5.99e-08_rd_c23_pre4x2m2_post0x0m1_ 2.1267s  rel=1.138
+  trial  64: GaussSeidel_t2.07e-07_rd_c18_pre3x2m2_post0x0m2_ 2.1188s  rel=1.134
+  trial  65: GaussSeidel_t4.97e-08_rd_c7_pre2x2m1_post0x0m2_f 2.0805s  rel=1.114
+  trial  66: GaussSeidel_t9.31e-08_rd_c14_pre2x2m1_post0x0m2_ 2.0688s  rel=1.107
+  trial  67: GaussSeidel_t9.71e-08_rd_c7_pre3x2m1_post0x0m2_f 2.0462s  rel=1.095
+  trial  68: GaussSeidel_t2.55e-07_rd_c16_pre1x2m1_post0x0m1_ 2.0662s  rel=1.106
+  trial  69: GaussSeidel_t1.75e-07_rd_c14_pre4x2m1_post0x0m1_ 2.0646s  rel=1.105
+  trial  70: GaussSeidel_t3.38e-08_rd_c33_pre4x2m1_post0x0m2_ 2.0646s  rel=1.105
+  trial  71: GaussSeidel_t1.58e-07_rd_c32_pre3x2m1_post0x0m1_ 2.0942s  rel=1.121
+  trial  72: GaussSeidel_t5.02e-08_rd_c10_pre4x2m1_post0x0m1_ 2.0833s  rel=1.115
+  trial  73: GaussSeidel_t7.58e-07_rd_c13_pre1x2m1_post0x0m2_ 2.0748s  rel=1.111
+  drift after trial 74: default rel=1.018
+  trial  74: GaussSeidel_t3.37e-08_rd_c26_pre3x2m1_post0x0m1_ 2.0726s  rel=1.109
+  trial  75: GaussSeidel_t1.21e-07_rd_c12_pre4x2m1_post0x0m1_ 2.0743s  rel=1.110
+  trial  76: GaussSeidel_t1.53e-07_rd_c9_pre1x2m2_post0x0m2_f 2.0636s  rel=1.105
+  trial  77: GaussSeidel_t2.35e-08_rd_c16_pre3x2m2_post0x0m2_ 2.1543s  rel=1.153
+  trial  78: GaussSeidel_t5.37e-08_rd_c43_pre4x2m1_post0x0m1_ 2.1285s  rel=1.139
+  trial  79: GaussSeidel_t2.55e-07_rd_c9_pre3x2m1_post0x0m1_f 2.0621s  rel=1.104
+  trial  80: GaussSeidel_t1.39e-06_rd_c18_pre1x2m2_post0x0m2_ 2.0647s  rel=1.105
+  trial  81: GaussSeidel_t3.25e-07_rd_c11_pre1x2m1_post0x0m2_ 2.0818s  rel=1.114
+  trial  82: GaussSeidel_t8.6e-08_rd_c13_pre3x2m1_post0x0m2_f 2.0831s  rel=1.115
+  trial  83: GaussSeidel_t1.53e-07_rd_c6_pre3x2m1_post0x0m3_f 2.0629s  rel=1.104
+  trial  84: GaussSeidel_t7.71e-08_rd_c9_pre3x2m1_post1x0m1_f 2.2179s  rel=1.187
+  trial  85: GaussSeidel_t3.93e-07_rd_c9_pre3x2m1_post0x0m1_f 2.0591s  rel=1.102
+  trial  86: GaussSeidel_t3.55e-07_rd_c6_pre3x2m1_post0x0m1_f 2.0535s  rel=1.099
+  trial  87: GaussSeidel_t3.65e-07_rd_c5_pre3x2m2_post0x0m1_f 2.1228s  rel=1.136
+  trial  88: GaussSeidel_t4.82e-08_rd_c12_pre3x2m1_post0x0m1_ 2.0598s  rel=1.103
+  trial  89: GaussSeidel_t5.84e-07_rd_c11_pre3x2m1_post0x0m2_ 2.0554s  rel=1.100
+  trial  90: GaussSeidel_t1.38e-07_rd_c33_pre3x2m1_post0x0m3_ 2.0774s  rel=1.112
+  trial  91: GaussSeidel_t3.27e-07_rd_c7_pre2x2m2_post0x0m1_f 2.1478s  rel=1.150
+  trial  92: GaussSeidel_t2.86e-07_rd_c14_pre2x2m1_post0x0m2_ 2.0708s  rel=1.108
+  trial  93: GaussSeidel_t3.63e-07_rd_c3_pre3x2m1_post0x0m2_f 2.0389s  rel=1.091
+  trial  94: GaussSeidel_t8.56e-07_rd_c3_pre4x2m1_post0x0m2_f 2.0395s  rel=1.092
+  trial  95: GaussSeidel_t2.64e-08_rd_c22_pre4x2m1_post0x0m1_ 2.0532s  rel=1.099
+  trial  96: GaussSeidel_t9.62e-07_rd_c4_pre3x2m1_post0x0m2_f 2.0400s  rel=1.092
+  trial  97: GaussSeidel_t7.06e-07_rd_c2_pre4x2m1_post0x0m1_f 2.0364s  rel=1.090
+  trial  98: GaussSeidel_t1.84e-07_rd_c2_pre3x2m1_post0x0m2_f 2.0348s  rel=1.089
+  drift after trial 99: default rel=1.005
+  trial  99: GaussSeidel_t3.73e-07_rd_c3_pre4x2m1_post0x0m2_f 2.0377s  rel=1.091
+  trial 100: GaussSeidel_t5.64e-07_rd_c2_pre3x2m2_post0x0m2_f 2.1200s  rel=1.135
+  trial 101: GaussSeidel_t6.98e-08_rd_c19_pre4x2m1_post0x0m1_ 2.0771s  rel=1.112
+  trial 102: GaussSeidel_t1.87e-06_rd_c3_pre3x2m1_post0x0m2_f 2.0423s  rel=1.093
+  trial 103: GaussSeidel_t8e-07_rd_c2_pre4x2m1_post0x0m1_fin4 2.0374s  rel=1.091
+  trial 104: GaussSeidel_t3.64e-07_rd_c2_pre4x2m1_post0x0m1_f 2.0402s  rel=1.092
+  trial 105: GaussSeidel_t9.53e-07_rd_c4_pre4x2m1_post0x0m1_f 2.0405s  rel=1.092
+  trial 106: GaussSeidel_t9.83e-07_rd_c2_pre4x2m1_post0x0m2_f 2.0425s  rel=1.093
+  trial 107: GaussSeidel_t1.41e-06_rd_c3_pre4x2m1_post0x0m1_f 2.0403s  rel=1.092
+  trial 108: GaussSeidel_t5.72e-07_rd_c3_pre4x2m1_post0x0m1_f 2.0382s  rel=1.091
+  trial 109: GaussSeidel_t4.69e-07_rd_c3_pre4x2m1_post0x0m1_f 2.0480s  rel=1.096
+  trial 110: GaussSeidel_t2.53e-07_rd_c2_pre4x2m1_post0x0m1_f 2.0434s  rel=1.094
+  trial 111: GaussSeidel_t4.87e-07_rd_c2_pre4x2m1_post0x0m2_f 2.0419s  rel=1.093
+  trial 112: GaussSeidel_t8.5e-07_rd_c4_pre4x2m1_post0x0m1_fi 2.0385s  rel=1.091
+  trial 113: GaussSeidel_t7.4e-07_rd_c5_pre4x2m1_post0x0m3_fi 2.0398s  rel=1.092
+  trial 114: GaussSeidel_t1.98e-06_rd_c2_pre4x2m1_post0x0m1_f 2.0407s  rel=1.092
+  trial 115: GaussSeidel_t7.46e-07_rd_c2_pre4x2m2_post0x0m1_f 2.1205s  rel=1.135
+  trial 116: GaussSeidel_t7.98e-07_rd_c4_pre3x2m1_post0x0m3_f 2.0392s  rel=1.092
+  trial 117: GaussSeidel_t1.23e-06_rd_c4_pre4x2m2_post0x0m1_f 2.1197s  rel=1.135
+  trial 118: GaussSeidel_t5.19e-07_rd_c7_pre3x2m1_post0x0m3_f 2.0358s  rel=1.090
+  trial 119: GaussSeidel_t2.01e-07_rd_c3_pre3x2m1_post0x0m2_f 2.0362s  rel=1.090
+  trial 120: GaussSeidel_t5.05e-07_rd_c4_pre4x2m2_post0x0m1_f 2.1201s  rel=1.135
+  trial 121: GaussSeidel_t6.85e-07_rd_c3_pre3x2m1_post0x0m1_f 2.0353s  rel=1.089
+  trial 122: GaussSeidel_t1.91e-07_rd_c2_pre4x2m1_post0x0m2_f 2.0365s  rel=1.090
+  trial 123: GaussSeidel_t4.07e-07_rd_c3_pre3x2m1_post0x0m3_f 2.0370s  rel=1.090
+  drift after trial 124: default rel=1.006
+  trial 124: GaussSeidel_t3.91e-07_rd_c5_pre3x2m1_post0x0m3_f 2.0352s  rel=1.089
+  trial 125: GaussSeidel_t3.03e-07_rd_c3_pre3x2m1_post0x0m2_f 2.0400s  rel=1.092
+  trial 126: GaussSeidel_t1.04e-07_rd_c3_pre3x2m1_post0x0m2_f 2.0349s  rel=1.089
+  trial 127: GaussSeidel_t1.01e-07_rd_c2_pre3x2m1_post0x0m2_f 2.0364s  rel=1.090
+  trial 128: GaussSeidel_t9.19e-07_rd_c3_pre3x2m1_post0x0m1_f 2.0280s  rel=1.086
+  trial 129: GaussSeidel_t1.77e-07_rd_c5_pre4x2m1_post0x0m2_f 2.0386s  rel=1.091
+  trial 130: GaussSeidel_t6.7e-08_rd_c3_pre3x2m1_post0x0m3_fi 2.0384s  rel=1.091
+  trial 131: GaussSeidel_t1.14e-07_rd_c2_pre3x2m1_post0x0m2_f 2.0394s  rel=1.092
+  trial 132: GaussSeidel_t6.07e-07_rd_c3_pre3x2m1_post0x0m1_f 2.0392s  rel=1.092
+  trial 133: GaussSeidel_t2.32e-07_rd_c2_pre3x2m1_post0x0m3_f 2.0387s  rel=1.091
+  trial 134: GaussSeidel_t5.57e-08_rd_c2_pre3x2m1_post0x0m2_f 2.0333s  rel=1.088
+  trial 135: GaussSeidel_t5.19e-08_rd_c3_pre3x2m1_post0x0m2_f 2.0389s  rel=1.091
+  trial 136: GaussSeidel_t2.19e-07_rd_c2_pre3x2m2_post0x0m2_f 2.1224s  rel=1.136
+  trial 137: GaussSeidel_t5.44e-07_rd_c6_pre3x2m1_post0x0m4_f 2.0358s  rel=1.090
+  trial 138: GaussSeidel_t1.54e-07_rd_c4_pre3x2m1_post0x0m2_f 2.0345s  rel=1.089
+  trial 139: GaussSeidel_t3.12e-07_rd_c4_pre3x2m1_post0x0m3_f 2.0419s  rel=1.093
+  trial 140: GaussSeidel_t3.98e-08_rd_c2_pre3x2m1_post0x0m1_f 2.0408s  rel=1.092
+  trial 141: GaussSeidel_t7.45e-07_rd_c7_pre3x2m1_post0x0m4_f 2.0372s  rel=1.090
+  trial 142: GaussSeidel_t1.47e-07_rd_c4_pre3x2m1_post0x0m2_f 2.0376s  rel=1.091
+  trial 143: GaussSeidel_t8.67e-08_rd_c3_pre3x2m1_post0x0m1_f 2.0367s  rel=1.090
+  trial 144: GaussSeidel_t1.4e-06_rd_c3_pre3x2m1_post0x0m1_fi 2.0349s  rel=1.089
+  trial 145: GaussSeidel_t2.17e-07_rd_c2_pre4x2m1_post0x0m2_f 2.0394s  rel=1.092
+  trial 146: GaussSeidel_t2.15e-07_rd_c7_pre3x2m1_post0x0m2_f 2.0343s  rel=1.089
+  trial 147: GaussSeidel_t3.95e-07_rd_c9_pre3x2m1_post0x0m3_f 2.0345s  rel=1.089
+  trial 148: GaussSeidel_t1.68e-06_rd_c4_pre3x2m1_post0x0m1_f 2.0366s  rel=1.090
+  drift after trial 149: default rel=1.006
+  trial 149: GaussSeidel_t3.03e-07_rd_c8_pre3x2m1_post0x0m3_f 2.0337s  rel=1.089
+
+[pitzDaily_struct_L1] BEST rel=1.086  {'smoother': 'GaussSeidel', 'tolerance': 9.191078884575741e-07, 'cacheAgglomeration': True, 'nCellsInCoarsestLevel': 3, 'nPreSweeps': 3, 'preSweepsLevelMultiplier': 2, 'maxPreSweeps': 1, 'nPostSweeps': 0, 'postSweepsLevelMultiplier': 0, 'maxPostSweeps': 1, 'nFinestSweeps': 4, 'interpolateCorrection': False, 'scaleCorrection': True, 'directSolveCoarsest': False, 'solverCoarsest': 'PCG', 'preconditionerCoarsest': 'DIC', 'toleranceCoarsest': 2.3210638514939493e-06, 'relTolCoarsest': 0.10514709002535581}
+
+======================================================================
+CAMPAIGN SUMMARY
+======================================================================
+  pitzDaily_struct_L1          default=  1.8682s best_rel=1.086
+
+Do different cases prefer different configs?
+  pitzDaily_struct_L1          {'smoother': 'GaussSeidel', 'tolerance': 9.191078884575741e-07, 'cacheAgglomeration': True, 'nCellsInCoarsestLevel': 3, 'nPreSweeps': 3, 'preSweepsLevelMultiplier': 2, 'maxPreSweeps': 1, 'nPostSweeps': 0, 'postSweepsLevelMultiplier': 0, 'maxPostSweeps': 1, 'nFinestSweeps': 4, 'interpolateCorrection': False, 'scaleCorrection': True, 'directSolveCoarsest': False, 'solverCoarsest': 'PCG', 'preconditionerCoarsest': 'DIC', 'toleranceCoarsest': 2.3210638514939493e-06, 'relTolCoarsest': 0.10514709002535581}

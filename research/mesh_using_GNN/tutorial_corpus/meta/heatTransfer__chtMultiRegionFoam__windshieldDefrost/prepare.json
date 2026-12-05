@@ -1,0 +1,124 @@
+{
+ "tutorial": "heatTransfer/chtMultiRegionFoam/windshieldDefrost",
+ "case_id": "heatTransfer__chtMultiRegionFoam__windshieldDefrost",
+ "application": "chtMultiRegionFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "",
+ "status": "ok",
+ "notes": [
+  "shipped p_rgh block sets ['agglomerator', 'cacheAgglomeration', 'mergeLevels', 'nCellsInCoarsestLevel', 'nFinestSweeps', 'nPostSweeps', 'nPreSweeps']; the reference run uses stock values for these (the shipped anchor does not)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 1.511682911994285,
+  "steps": [
+   "blockMesh",
+   "chtMultiRegionFoam",
+   "splitMeshRegions",
+   "subsetMesh",
+   "topoSet"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_heatTransfer__chtMultiRegionFoam__windshieldDefrost/chtMultiRegionFoam"
+ },
+ "regions": [
+  "exterior",
+  "ice",
+  "cabin"
+ ],
+ "n_cells": 287640,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": "exterior",
+   "rewritten": true,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {
+    "smoother": [
+     "DICGaussSeidel",
+     "GaussSeidel"
+    ]
+   },
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  },
+  {
+   "field": "p_rgh",
+   "region": "ice",
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  },
+  {
+   "field": "p_rgh",
+   "region": "cabin",
+   "rewritten": true,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {
+    "smoother": [
+     "DICGaussSeidel",
+     "GaussSeidel"
+    ]
+   },
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "exterior": {
+   "solver": "GAMG",
+   "tolerance": "1e-06",
+   "relTol": "0.1",
+   "smoother": "GaussSeidel",
+   "nPreSweeps": "0",
+   "nPostSweeps": "2",
+   "nFinestSweeps": "2",
+   "cacheAgglomeration": "true",
+   "nCellsInCoarsestLevel": "10",
+   "agglomerator": "faceAreaPair",
+   "mergeLevels": "1"
+  },
+  "ice": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-07",
+   "relTol": "0.01"
+  },
+  "cabin": {
+   "solver": "GAMG",
+   "tolerance": "1e-06",
+   "relTol": "0.1",
+   "smoother": "GaussSeidel",
+   "nPreSweeps": "0",
+   "nPostSweeps": "2",
+   "nFinestSweeps": "2",
+   "cacheAgglomeration": "true",
+   "nCellsInCoarsestLevel": "10",
+   "agglomerator": "faceAreaPair",
+   "mergeLevels": "1"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 400.0,
+  "startTime": 0.0,
+  "endTime": 400.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

@@ -1,0 +1,6 @@
+Restore 0/ from 0.orig/
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__aerofoilNACA0012
+Running transformPoints on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__aerofoilNACA0012
+Running extrudeMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__aerofoilNACA0012
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__aerofoilNACA0012
+Running rhoSimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/compressible__rhoSimpleFoam__aerofoilNACA0012

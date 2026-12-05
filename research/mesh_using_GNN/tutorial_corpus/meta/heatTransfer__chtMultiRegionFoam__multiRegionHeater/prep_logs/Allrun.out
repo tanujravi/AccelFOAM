@@ -1,0 +1,3 @@
+Running ./Allrun.pre on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__multiRegionHeater
+Running decomposePar on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__multiRegionHeater
+Running chtMultiRegionFoam (4 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionFoam__multiRegionHeater 

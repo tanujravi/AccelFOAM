@@ -1,0 +1,32 @@
+{
+ "case_id": "compressible__rhoPimpleFoam__RAS__angledDuct",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 28000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 17.763854371849447,
+ "default_p_solve_s": 4.24049,
+ "p_solve_share": 0.23930530474040634,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.304181828043457,
+  "FDIC": 2.0658673879669562,
+  "symGaussSeidel": 2.0146044442977105,
+  "shipped": 3.0206886468309087
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.13026826539356262,
+ "keep_functions": false,
+ "status": "campaign"
+}

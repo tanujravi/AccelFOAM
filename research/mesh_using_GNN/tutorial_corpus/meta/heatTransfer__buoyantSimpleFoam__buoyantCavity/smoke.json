@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__buoyantSimpleFoam__buoyantCavity",
+ "criterion": "endTime",
+ "default_smoother": "DICGaussSeidel",
+ "n_procs": 1,
+ "n_cells": 78750,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 97.55022142198868,
+ "default_p_solve_s": 16.0087,
+ "p_solve_share": 0.1641917948717949,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.0252112913603226,
+  "FDIC": 1.7026241980922872,
+  "symGaussSeidel": 2.223928239020033,
+  "shipped": 1.2780737973726786
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.7153682904279169,
+ "keep_functions": false,
+ "status": "campaign"
+}

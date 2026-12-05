@@ -1,0 +1,67 @@
+{
+ "tutorial": "heatTransfer/chtMultiRegionFoam/externalSolarLoad",
+ "case_id": "heatTransfer__chtMultiRegionFoam__externalSolarLoad",
+ "application": "chtMultiRegionFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "",
+ "status": "ok",
+ "notes": [
+  "tutorial solves p_rgh with PCG; switched to GAMG (shipped setup kept as an anchor)"
+ ],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.8711622480004735,
+  "steps": [
+   "blockMesh",
+   "changeDictionary.air",
+   "changeDictionary.floor",
+   "changeDictionary.solid",
+   "chtMultiRegionFoam",
+   "splitMeshRegions",
+   "topoSet",
+   "viewFactorsGen.air"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_heatTransfer__chtMultiRegionFoam__externalSolarLoad/chtMultiRegionFoam"
+ },
+ "regions": [
+  "air"
+ ],
+ "n_cells": 39384,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": "air",
+   "rewritten": false,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "air": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-7",
+   "relTol": "0.05"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "1000",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 18000.0,
+  "startTime": 0.0,
+  "endTime": 18000.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

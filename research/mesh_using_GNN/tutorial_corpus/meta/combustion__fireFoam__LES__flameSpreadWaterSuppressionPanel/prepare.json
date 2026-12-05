@@ -1,0 +1,64 @@
+{
+ "tutorial": "combustion/fireFoam/LES/flameSpreadWaterSuppressionPanel",
+ "case_id": "combustion__fireFoam__LES__flameSpreadWaterSuppressionPanel",
+ "application": "fireFoam",
+ "field": "p_rgh",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": true,
+  "solver_reached": true,
+  "returncode": -15,
+  "wall_time": 0.1987959030084312,
+  "steps": [
+   "blockMesh",
+   "changeDictionary",
+   "createPatch",
+   "createPatch.filmRegion",
+   "extrudeToRegionMesh",
+   "extrudeToRegionMesh.pyr",
+   "fireFoam",
+   "topoSet",
+   "topoSet.filmRegion"
+  ],
+  "solver_call": "/home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/.shim_combustion__fireFoam__LES__flameSpreadWaterSuppressionPanel/fireFoam"
+ },
+ "regions": [],
+ "n_cells": 4000,
+ "fvsolution": [
+  {
+   "field": "p_rgh",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "p_rgh",
+   "final_key_was": "p_rghFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-5",
+   "relTol": "0.01",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 10.0,
+  "startTime": 0.0,
+  "endTime": 10.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

@@ -1,0 +1,8 @@
+Restore 0/ from 0.orig/
+Running chemkinToFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__SandiaD_LTS
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__SandiaD_LTS
+Running setFields on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__SandiaD_LTS
+writeInterval   1500;
+endTime         1500;
+chemistry       off;
+Running reactingFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/combustion__reactingFoam__RAS__SandiaD_LTS

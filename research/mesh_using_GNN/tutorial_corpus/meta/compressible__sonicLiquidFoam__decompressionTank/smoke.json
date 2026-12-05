@@ -1,0 +1,29 @@
+{
+ "case_id": "compressible__sonicLiquidFoam__decompressionTank",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 3725,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 0.7008570381440222,
+ "default_p_solve_s": 0.0740405,
+ "p_solve_share": 0.10730507246376812,
+ "asymmetric": true,
+ "smoothers": [
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": null,
+  "FDIC": null,
+  "symGaussSeidel": 0.9374963702298066,
+  "shipped": 0.5897029328543162
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.00513961827972283,
+ "keep_functions": false,
+ "status": "campaign"
+}

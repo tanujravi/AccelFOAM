@@ -1,0 +1,69 @@
+{
+ "tutorial": "combustion/XiFoam/RAS/moriyoshiHomogeneous",
+ "case_id": "combustion__XiFoam__RAS__moriyoshiHomogeneous__unstruct",
+ "application": "XiFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "2D",
+ "regions": [],
+ "n_cells": 2610,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "\"(p|rho)\"",
+   "final_key_was": "\"(p|rho)Final\"",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "PCG",
+   "shipped_final_solver": "PCG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "PCG",
+   "preconditioner": "DIC",
+   "tolerance": "1e-06",
+   "relTol": "0.1"
+  }
+ },
+ "shipped_solver": "PCG",
+ "shipped_smoother": null,
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "timeStep",
+  "writeInterval_was": "20",
+  "writeControl": "runTime",
+  "writeInterval": 0.005,
+  "startTime": 0.0,
+  "endTime": 0.005
+ },
+ "criterion": "endTime",
+ "n_procs": 1,
+ "status": "ok",
+ "notes": [],
+ "unstruct": {
+  "base_case_id": "combustion__XiFoam__RAS__moriyoshiHomogeneous",
+  "n_target": 2450,
+  "bl_first": null,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "2D",
+  "iterations": [
+   {
+    "h": 0.00151657508881031,
+    "ok": true,
+    "error": null,
+    "n_cells": 2610,
+    "layers": null
+   }
+  ],
+  "quality": {
+   "max_non_ortho": 21.8759,
+   "max_skewness": 0.287223,
+   "failed_checks": 0
+  },
+  "h": 0.00151657508881031
+ }
+}

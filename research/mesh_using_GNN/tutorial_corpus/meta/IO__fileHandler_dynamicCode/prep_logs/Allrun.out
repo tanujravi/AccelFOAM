@@ -1,0 +1,3 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/IO__fileHandler_dynamicCode
+Running redistributePar (5 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/IO__fileHandler_dynamicCode 
+Running icoFoam (5 processes) on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/IO__fileHandler_dynamicCode 

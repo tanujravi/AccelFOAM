@@ -1,0 +1,55 @@
+{
+ "tutorial": "compressible/rhoPimpleFoam/RAS/TJunction",
+ "case_id": "compressible__rhoPimpleFoam__RAS__TJunction",
+ "application": "rhoPimpleFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "status": "ok",
+ "notes": [],
+ "preprocessing": {
+  "allrun": false,
+  "solver_reached": true,
+  "returncode": 0,
+  "wall_time": 0.02952199405990541,
+  "steps": [
+   "blockMesh"
+  ]
+ },
+ "regions": [],
+ "n_cells": 3875,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-08",
+   "relTol": "0.01",
+   "smoother": "GaussSeidel"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.1",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 1.0,
+  "startTime": 0.0,
+  "endTime": 1.0
+ },
+ "criterion": "endTime",
+ "n_procs": 1
+}

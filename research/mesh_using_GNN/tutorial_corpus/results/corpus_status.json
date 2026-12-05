@@ -1,0 +1,574 @@
+{
+ "multiphase__interFoam__laminar__damBreak__damBreak": {
+  "stage": "smoked:campaign",
+  "projected_h": 0.023036338240917154,
+  "t": "10-18 22:40"
+ },
+ "multiphase__interFoam__laminar__damBreak__damBreak__unstruct": {
+  "stage": "campaign_done",
+  "projected_h": 0.03260216151845331,
+  "t": "10-05 22:14"
+ },
+ "incompressible__simpleFoam__pitzDaily": {
+  "stage": "smoked:campaign",
+  "projected_h": 0.026542095741257075,
+  "t": "10-18 22:40"
+ },
+ "incompressible__simpleFoam__pitzDaily__unstruct": {
+  "stage": "campaign_done",
+  "projected_h": 0.02658940077891263,
+  "t": "10-05 22:21"
+ },
+ "incompressible__simpleFoam__squareBend": {
+  "stage": "smoked:campaign",
+  "projected_h": 0.45448714750997415,
+  "t": "10-19 00:26"
+ },
+ "incompressible__simpleFoam__squareBend__unstruct": {
+  "stage": "campaign_done",
+  "projected_h": 0.7236144237742606,
+  "t": "10-05 23:54"
+ },
+ "DNS__dnsFoam__boxTurb16": {
+  "stage": "smoked:campaign",
+  "n_cells": 4096,
+  "t": "10-18 22:40",
+  "projected_h": 0.0208671273503763
+ },
+ "DNS__dnsFoam__boxTurb16__unstruct": {
+  "stage": "prepared:unsupported",
+  "n_cells": 4096,
+  "t": "10-05 23:57"
+ },
+ "IO__fileHandler_dynamicCode": {
+  "stage": "smoked:campaign",
+  "n_cells": 25,
+  "t": "10-18 22:40",
+  "projected_h": 0.00013327610989411674
+ },
+ "IO__fileHandler_dynamicCode__unstruct": {
+  "stage": "campaign_done",
+  "n_cells": 16,
+  "t": "10-06 00:02",
+  "projected_h": 0.00012788422483329972
+ },
+ "IO__systemCall": {
+  "stage": "smoked:campaign",
+  "n_cells": 1280,
+  "t": "10-18 22:40",
+  "projected_h": 0.05382569904322737
+ },
+ "IO__systemCall__unstruct": {
+  "stage": "campaign_done",
+  "n_cells": 1210,
+  "t": "10-06 00:12",
+  "projected_h": 0.054424823420122274
+ },
+ "basic__simpleFoam__implicitAMI": {
+  "stage": "smoked:default_failed",
+  "n_cells": 24,
+  "t": "10-18 22:40",
+  "projected_h": null
+ },
+ "combustion__XiFoam__RAS__moriyoshiHomogeneous": {
+  "stage": "smoked:campaign",
+  "n_cells": 2450,
+  "t": "10-18 22:40",
+  "projected_h": 0.06665931764796067
+ },
+ "combustion__XiFoam__RAS__moriyoshiHomogeneous__unstruct": {
+  "stage": "campaign_done",
+  "n_cells": 2610,
+  "t": "10-06 00:23",
+  "projected_h": 0.0663275072387575
+ },
+ "combustion__coldEngineFoam__freePiston": {
+  "stage": "smoked:campaign",
+  "n_cells": 6500,
+  "t": "10-18 22:40",
+  "projected_h": 0.23155398690638446
+ },
+ "combustion__coldEngineFoam__freePiston__unstruct": {
+  "stage": "prepared:unsupported",
+  "n_cells": 6500,
+  "t": "10-06 00:42"
+ },
+ "combustion__fireFoam__LES__compartmentFire": {
+  "stage": "smoked:default_failed",
+  "n_cells": 211640,
+  "t": "10-19 00:26",
+  "projected_h": null
+ },
+ "combustion__fireFoam__LES__flameSpreadWaterSuppressionPanel": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.37980777417783007
+ },
+ "combustion__fireFoam__LES__flameSpreadWaterSuppressionPanel__unstruct": {
+  "stage": "prepared:unsupported",
+  "n_cells": 4000,
+  "t": "10-06 01:09"
+ },
+ "combustion__fireFoam__LES__oppositeBurningPanels": {
+  "stage": "smoked:default_failed",
+  "n_cells": 143040,
+  "t": "10-19 00:26",
+  "projected_h": null
+ },
+ "combustion__fireFoam__LES__simplePMMApanel": {
+  "stage": "smoked:default_failed",
+  "n_cells": 100,
+  "t": "10-18 22:40",
+  "projected_h": null
+ },
+ "combustion__fireFoam__LES__smallPoolFire2D": {
+  "stage": "smoked:campaign",
+  "n_cells": 22500,
+  "t": "10-18 22:40",
+  "projected_h": 2.7334817346174582
+ },
+ "combustion__fireFoam__LES__smallPoolFire2D__unstruct": {
+  "stage": "smoked:campaign",
+  "n_cells": 23080,
+  "t": "10-14 00:43",
+  "projected_h": 4.45903849242845
+ },
+ "combustion__fireFoam__LES__smallPoolFire3D": {
+  "stage": "smoked:too_long",
+  "n_cells": 216000,
+  "t": "10-19 00:26",
+  "projected_h": 42.08108407359745
+ },
+ "combustion__reactingFoam__RAS__DLR_A_LTS": {
+  "stage": "smoked:default_failed",
+  "n_cells": 3466,
+  "t": "10-18 22:40",
+  "projected_h": null
+ },
+ "combustion__reactingFoam__RAS__SandiaD_LTS": {
+  "stage": "smoked:campaign",
+  "n_cells": 5170,
+  "t": "10-18 22:40",
+  "projected_h": 1.1946319637191483
+ },
+ "combustion__reactingFoam__RAS__SandiaD_LTS__unstruct": {
+  "stage": "prepared:unsupported",
+  "n_cells": 5170,
+  "t": "10-07 04:49"
+ },
+ "combustion__reactingFoam__RAS__chokedNozzle": {
+  "stage": "smoked:campaign",
+  "n_cells": 15600,
+  "t": "10-18 22:40",
+  "projected_h": 9.636269993515743
+ },
+ "combustion__reactingFoam__RAS__chokedNozzle__unstruct": {
+  "stage": "smoked:too_long",
+  "n_cells": 17056,
+  "t": "10-14 00:43",
+  "projected_h": null
+ },
+ "combustion__reactingFoam__RAS__membrane": {
+  "stage": "smoked:campaign",
+  "n_cells": 18632,
+  "t": "10-18 22:40",
+  "projected_h": 0.10729998452829509
+ },
+ "combustion__reactingFoam__RAS__membrane__unstruct": {
+  "stage": "prepared:mesh_failed",
+  "n_cells": 18632,
+  "t": "10-09 00:06"
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2D": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.18843932208954356
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2D__unstruct": {
+  "stage": "campaign_done",
+  "n_cells": 4130,
+  "t": "10-09 00:48",
+  "projected_h": 0.33448229108859473
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2DLTS": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.13558685487640712
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2DLTS__unstruct": {
+  "stage": "campaign_done",
+  "n_cells": 4130,
+  "t": "10-09 01:11",
+  "projected_h": 0.1299485535620091
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2DLTS_GRI_TDAC": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 4.2417221960087
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2DLTS_GRI_TDAC__unstruct": {
+  "stage": "campaign_done",
+  "n_cells": 4130,
+  "t": "10-09 05:07",
+  "projected_h": 2.9967889921277915
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2D_GRI": {
+  "stage": "smoked:too_long",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": null
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2D_GRI_TDAC": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 15.887455610810237
+ },
+ "combustion__reactingFoam__laminar__counterFlowFlame2D_GRI_TDAC__unstruct": {
+  "stage": "smoked:too_long",
+  "n_cells": 4130,
+  "t": "10-14 00:43",
+  "projected_h": 24.61595484731564
+ },
+ "compressible__acousticFoam__obliqueAirJet__precursor": {
+  "stage": "too_large",
+  "n_cells": 1216000,
+  "t": "10-14 00:43"
+ },
+ "compressible__rhoPimpleAdiabaticFoam__rutlandVortex2D": {
+  "stage": "smoked:too_long",
+  "n_cells": 90000,
+  "t": "10-18 22:40",
+  "projected_h": null
+ },
+ "compressible__rhoPimpleFoam__LES__pitzDaily": {
+  "stage": "smoked:campaign",
+  "n_cells": 12225,
+  "t": "10-18 22:40",
+  "projected_h": 7.443874944910718
+ },
+ "compressible__rhoPimpleFoam__LES__pitzDaily__unstruct": {
+  "stage": "smoked:campaign",
+  "n_cells": 13022,
+  "t": "10-14 03:09",
+  "projected_h": 6.186827594728986
+ },
+ "compressible__rhoPimpleFoam__RAS__TJunction": {
+  "stage": "smoked:campaign",
+  "n_cells": 3875,
+  "t": "10-18 22:40",
+  "projected_h": 1.7056036229467333
+ },
+ "compressible__rhoPimpleFoam__RAS__TJunction__unstruct": {
+  "stage": "smoked:default_failed",
+  "n_cells": 4220,
+  "t": "10-14 05:28",
+  "projected_h": null
+ },
+ "compressible__rhoPimpleFoam__RAS__TJunctionAverage": {
+  "stage": "smoked:campaign",
+  "n_cells": 3875,
+  "t": "10-18 22:40",
+  "projected_h": 1.765906307337185
+ },
+ "compressible__rhoPimpleFoam__RAS__TJunctionAverage__unstruct": {
+  "stage": "smoked:default_failed",
+  "n_cells": 4220,
+  "t": "10-14 07:45",
+  "projected_h": null
+ },
+ "compressible__rhoPimpleFoam__RAS__aerofoilNACA0012": {
+  "stage": "smoked:campaign",
+  "n_cells": 16000,
+  "t": "10-18 22:40",
+  "projected_h": 1.167693184284028
+ },
+ "compressible__rhoPimpleFoam__RAS__aerofoilNACA0012__unstruct": {
+  "stage": "prepared:map_failed",
+  "n_cells": 16000,
+  "t": "10-14 09:26"
+ },
+ "compressible__rhoPimpleFoam__RAS__angledDuct": {
+  "stage": "smoked:campaign",
+  "n_cells": 28000,
+  "t": "10-18 22:40",
+  "projected_h": 0.13026826539356262
+ },
+ "compressible__rhoPimpleFoam__RAS__angledDuct__unstruct": {
+  "stage": "prepared:unsupported",
+  "n_cells": 28000,
+  "t": "10-14 09:43"
+ },
+ "compressible__rhoPimpleFoam__RAS__angledDuctLTS": {
+  "stage": "smoked:campaign",
+  "n_cells": 28000,
+  "t": "10-18 22:40",
+  "projected_h": 0.1095651354379952
+ },
+ "compressible__rhoPimpleFoam__RAS__cavity": {
+  "stage": "smoked:campaign",
+  "n_cells": 400,
+  "t": "10-18 22:40",
+  "projected_h": 0.0010931712583017847
+ },
+ "compressible__rhoPimpleFoam__RAS__mixerVessel2D": {
+  "stage": "smoked:campaign",
+  "n_cells": 3072,
+  "t": "10-18 22:40",
+  "projected_h": 0.0541705805954213
+ },
+ "compressible__rhoPimpleFoam__RAS__squareBendLiq": {
+  "stage": "smoked:campaign",
+  "n_cells": 112000,
+  "t": "10-19 00:26",
+  "projected_h": 0.6770534521665735
+ },
+ "compressible__rhoPimpleFoam__laminar__helmholtzResonance": {
+  "stage": "prepared:prep_failed",
+  "n_cells": null,
+  "t": "10-16 02:22"
+ },
+ "compressible__rhoPimpleFoam__laminar__sineWaveDamping": {
+  "stage": "smoked:campaign",
+  "n_cells": 1000,
+  "t": "10-18 22:40",
+  "projected_h": 0.34476142413541677
+ },
+ "compressible__rhoPorousSimpleFoam__angledDuct__explicit": {
+  "stage": "smoked:campaign",
+  "n_cells": 28000,
+  "t": "10-18 22:40",
+  "projected_h": 0.24219912975172825
+ },
+ "compressible__rhoPorousSimpleFoam__angledDuct__implicit": {
+  "stage": "smoked:campaign",
+  "n_cells": 28000,
+  "t": "10-18 22:40",
+  "projected_h": 0.014059554454094422
+ },
+ "compressible__rhoSimpleFoam__aerofoilNACA0012": {
+  "stage": "smoked:campaign",
+  "n_cells": 16000,
+  "t": "10-18 22:40",
+  "projected_h": 0.12708755793779467
+ },
+ "compressible__rhoSimpleFoam__angledDuctExplicitFixedCoeff": {
+  "stage": "smoked:campaign",
+  "n_cells": 28000,
+  "t": "10-18 22:40",
+  "projected_h": 0.1489160588307617
+ },
+ "compressible__rhoSimpleFoam__gasMixing__injectorPipe": {
+  "stage": "error",
+  "t": "10-19 00:26"
+ },
+ "compressible__rhoSimpleFoam__squareBend": {
+  "stage": "smoked:campaign",
+  "n_cells": 112000,
+  "t": "10-19 00:26",
+  "projected_h": 0.23136502488764626
+ },
+ "compressible__rhoSimpleFoam__squareBendLiq": {
+  "stage": "smoked:campaign",
+  "n_cells": 112000,
+  "t": "10-19 00:26",
+  "projected_h": 1.0377150666015225
+ },
+ "compressible__rhoSimpleFoam__squareBendLiqNoNewtonian": {
+  "stage": "smoked:campaign",
+  "n_cells": 112000,
+  "t": "10-19 00:26",
+  "projected_h": 0.20229181029337148
+ },
+ "compressible__sonicFoam__RAS__nacaAirfoil": {
+  "stage": "smoked:default_failed",
+  "n_cells": 40000,
+  "t": "10-18 22:40",
+  "projected_h": null
+ },
+ "compressible__sonicFoam__RAS__prism": {
+  "stage": "smoked:campaign",
+  "n_cells": 6636,
+  "t": "10-18 22:40",
+  "projected_h": 0.0690408268221654
+ },
+ "compressible__sonicFoam__laminar__forwardStep": {
+  "stage": "smoked:campaign",
+  "n_cells": 5250,
+  "t": "10-18 22:40",
+  "projected_h": 0.2537257009696526
+ },
+ "compressible__sonicFoam__laminar__shockTube": {
+  "stage": "smoked:campaign",
+  "n_cells": 1000,
+  "t": "10-18 22:40",
+  "projected_h": 0.007482882389177879
+ },
+ "compressible__sonicLiquidFoam__decompressionTank": {
+  "stage": "smoked:campaign",
+  "n_cells": 3725,
+  "t": "10-18 22:40",
+  "projected_h": 0.00513961827972283
+ },
+ "electromagnetics__mhdFoam__hartmann": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.11429836643335876
+ },
+ "heatTransfer__buoyantBoussinesqPimpleFoam__BenardCells": {
+  "stage": "smoked:campaign",
+  "n_cells": 900,
+  "t": "10-18 22:40",
+  "projected_h": 0.009788781449974826
+ },
+ "heatTransfer__buoyantBoussinesqPimpleFoam__hotRoom": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.04126952541076268
+ },
+ "heatTransfer__buoyantBoussinesqSimpleFoam__hotRoom": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.03430453558405862
+ },
+ "heatTransfer__buoyantBoussinesqSimpleFoam__iglooWithFridges": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 6.275127926246729
+ },
+ "heatTransfer__buoyantPimpleFoam__hotRoom": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.9944415319800999
+ },
+ "heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell": {
+  "stage": "smoked:campaign",
+  "n_cells": 4000,
+  "t": "10-18 22:40",
+  "projected_h": 0.07026193063907947
+ },
+ "heatTransfer__buoyantPimpleFoam__thermocoupleTestCase": {
+  "stage": "smoked:campaign",
+  "n_cells": 8000,
+  "t": "10-18 22:40",
+  "projected_h": 3.9280644830313203
+ },
+ "heatTransfer__buoyantSimpleFoam__buoyantCavity": {
+  "stage": "smoked:campaign",
+  "n_cells": 78750,
+  "t": "10-18 22:40",
+  "projected_h": 0.7153682904279169
+ },
+ "heatTransfer__buoyantSimpleFoam__circuitBoardCooling": {
+  "stage": "smoked:campaign",
+  "n_cells": 2000,
+  "t": "10-18 22:40",
+  "projected_h": 0.039921540282977126
+ },
+ "heatTransfer__buoyantSimpleFoam__comfortHotRoom": {
+  "stage": "smoked:campaign",
+  "n_cells": 48000,
+  "t": "10-18 22:40",
+  "projected_h": 2.1894262174691543
+ },
+ "heatTransfer__buoyantSimpleFoam__hotRadiationRoom": {
+  "stage": "smoked:campaign",
+  "n_cells": 104000,
+  "t": "10-18 22:40",
+  "projected_h": 1.2087953550846628
+ },
+ "heatTransfer__buoyantSimpleFoam__hotRadiationRoomFvDOM": {
+  "stage": "campaign_done",
+  "n_cells": 104000,
+  "t": "10-19 00:26",
+  "projected_h": 2.7790859890423407
+ },
+ "heatTransfer__buoyantSimpleFoam__roomWithThickCeiling": {
+  "stage": "campaign_done",
+  "n_cells": 2000,
+  "t": "10-19 00:37",
+  "projected_h": 0.14362157342866705
+ },
+ "heatTransfer__buoyantSimpleFoam__simpleCarSolarPanel": {
+  "stage": "campaign_done",
+  "n_cells": 34761,
+  "t": "10-19 00:40",
+  "projected_h": 0.014022263016677852
+ },
+ "heatTransfer__chtMultiRegionFoam__externalSolarLoad": {
+  "stage": "campaign_done",
+  "n_cells": 39384,
+  "t": "10-19 02:50",
+  "projected_h": 1.145682776157349
+ },
+ "heatTransfer__chtMultiRegionFoam__multiRegionHeater": {
+  "stage": "prepared:needs_decision",
+  "n_cells": 2660,
+  "t": "10-19 02:50"
+ },
+ "heatTransfer__chtMultiRegionFoam__reverseBurner": {
+  "stage": "prepared:needs_decision",
+  "n_cells": 16000,
+  "t": "10-19 02:50"
+ },
+ "heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeater": {
+  "stage": "prepared:prep_failed",
+  "n_cells": null,
+  "t": "10-19 02:50"
+ },
+ "heatTransfer__chtMultiRegionFoam__snappyMultiRegionHeaterImplicit": {
+  "stage": "smoked:campaign",
+  "n_cells": 7252,
+  "t": "10-19 03:00",
+  "projected_h": 3.84996886257497
+ },
+ "heatTransfer__chtMultiRegionFoam__solarBeamWithTrees": {
+  "stage": "campaign_done",
+  "n_cells": 39384,
+  "t": "10-19 06:17",
+  "projected_h": 2.130510888733341
+ },
+ "heatTransfer__chtMultiRegionFoam__windshieldCondensation": {
+  "stage": "smoked:campaign",
+  "n_cells": 118890,
+  "t": "10-19 06:57",
+  "projected_h": 5.45492915160598
+ },
+ "heatTransfer__chtMultiRegionFoam__windshieldDefrost": {
+  "stage": "smoked:too_long",
+  "n_cells": 287640,
+  "t": "10-19 07:57",
+  "projected_h": null
+ },
+ "heatTransfer__chtMultiRegionSimpleFoam__cpuCabinet": {
+  "stage": "prepared:needs_decision",
+  "n_cells": 843053,
+  "t": "10-19 08:00"
+ },
+ "heatTransfer__chtMultiRegionSimpleFoam__heatExchanger": {
+  "stage": "smoked:too_long",
+  "n_cells": 279000,
+  "t": "10-19 09:00",
+  "projected_h": null
+ },
+ "heatTransfer__chtMultiRegionSimpleFoam__multiRegionHeaterRadiation": {
+  "stage": "campaign_done",
+  "n_cells": 2660,
+  "t": "10-19 09:06",
+  "projected_h": 0.06923920209065546
+ },
+ "heatTransfer__chtMultiRegionTwoPhaseEulerFoam__solidQuenching2D": {
+  "stage": "smoke",
+  "n_cells": 23300,
+  "t": "10-19 09:06"
+ }
+}

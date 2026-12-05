@@ -1,0 +1,32 @@
+{
+ "case_id": "compressible__rhoPimpleFoam__RAS__TJunction",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 3875,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 232.58231222000904,
+ "default_p_solve_s": 52.089,
+ "p_solve_share": 0.22408690040869006,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.12135191691144,
+  "FDIC": 1.7845936762080286,
+  "symGaussSeidel": 1.9024554128510818,
+  "shipped": 1.1720324828658641
+ },
+ "slots": 9,
+ "projected_campaign_h": 1.7056036229467333,
+ "keep_functions": false,
+ "status": "campaign"
+}

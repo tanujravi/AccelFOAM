@@ -1,0 +1,7 @@
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionSimpleFoam__heatExchanger
+Running blockMesh on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionSimpleFoam__heatExchanger
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionSimpleFoam__heatExchanger
+Running createBaffles on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionSimpleFoam__heatExchanger
+Running topoSet on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionSimpleFoam__heatExchanger
+Restore 0/ from 0.orig/
+Running chtMultiRegionSimpleFoam on /home/tanuj/projects/AccelFOAM/research/mesh_using_GNN/tutorial_corpus/data/heatTransfer__chtMultiRegionSimpleFoam__heatExchanger

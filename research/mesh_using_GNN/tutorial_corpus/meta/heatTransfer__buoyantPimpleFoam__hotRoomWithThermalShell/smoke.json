@@ -1,0 +1,32 @@
+{
+ "case_id": "heatTransfer__buoyantPimpleFoam__hotRoomWithThermalShell",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 4000,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 9.581172359874472,
+ "default_p_solve_s": 1.45088,
+ "p_solve_share": 0.15484311632870865,
+ "asymmetric": false,
+ "smoothers": [
+  "FDIC",
+  "DIC",
+  "DICGaussSeidel",
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": 1.2780657256285841,
+  "FDIC": 1.897269243493604,
+  "symGaussSeidel": 1.9756216916629907,
+  "shipped": 0.9167401852668725
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.07026193063907947,
+ "keep_functions": false,
+ "status": "campaign"
+}

@@ -1,0 +1,104 @@
+{
+ "tutorial": "combustion/reactingFoam/RAS/chokedNozzle",
+ "case_id": "combustion__reactingFoam__RAS__chokedNozzle__unstruct",
+ "application": "reactingFoam",
+ "field": "p",
+ "steady": "transient",
+ "dim": "3D",
+ "regions": [],
+ "n_cells": 17056,
+ "fvsolution": [
+  {
+   "field": "p",
+   "region": null,
+   "rewritten": true,
+   "field_key_was": "p",
+   "final_key_was": "pFinal",
+   "final_tuned": true,
+   "final_overrides": {},
+   "shipped_solver": "GAMG",
+   "shipped_final_solver": "GAMG"
+  }
+ ],
+ "shipped_p_block": {
+  "-": {
+   "solver": "GAMG",
+   "tolerance": "1e-07",
+   "relTol": "0.01",
+   "smoother": "GaussSeidel",
+   "cacheAgglomeration": "true",
+   "nCellsInCoarsestLevel": "1",
+   "agglomerator": "faceAreaPair",
+   "mergeLevels": "1"
+  }
+ },
+ "shipped_solver": "GAMG",
+ "shipped_smoother": "GaussSeidel",
+ "default_smoother": "GaussSeidel",
+ "write": {
+  "writeControl_was": "adjustable",
+  "writeInterval_was": "0.02",
+  "writeControl": "adjustableRunTime",
+  "writeInterval": 1.0,
+  "startTime": 0.0,
+  "endTime": 1.0
+ },
+ "criterion": "endTime",
+ "n_procs": 3,
+ "decomposition_method": "scotch",
+ "status": "ok",
+ "notes": [
+  "default diverged with tutorial settings: robust level 1 (>= 1 non-orth correctors, limited corrected 0.5)"
+ ],
+ "unstruct": {
+  "base_case_id": "combustion__reactingFoam__RAS__chokedNozzle",
+  "n_target": 15600,
+  "bl_first": 0.05999999999999991,
+  "bl_layers": 3,
+  "bl_ratio": 1.2,
+  "dim": "3D",
+  "iterations": [
+   {
+    "h": 0.11052094495893588,
+    "ok": true,
+    "error": null,
+    "n_cells": 26148,
+    "layers": [
+     {
+      "patch": "walls",
+      "faces": 3716,
+      "avg_layers": 2.98,
+      "thickness_m": 0.149,
+      "thickness_pct": 68.2
+     }
+    ]
+   },
+   {
+    "h": 0.1312852338684465,
+    "ok": true,
+    "error": null,
+    "n_cells": 17056,
+    "layers": [
+     {
+      "patch": "walls",
+      "faces": 2692,
+      "avg_layers": 2.99,
+      "thickness_m": 0.153,
+      "thickness_pct": 69.9
+     }
+    ]
+   }
+  ],
+  "quality": {
+   "max_non_ortho": 64.99927473,
+   "max_skewness": 2.526040722,
+   "failed_checks": 0
+  },
+  "h": 0.1312852338684465,
+  "robust": {
+   "level": 1,
+   "nNonOrthogonalCorrectors_min": 1,
+   "limiter": 0.5
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "case_id": "compressible__sonicFoam__laminar__forwardStep",
+ "criterion": "endTime",
+ "default_smoother": "GaussSeidel",
+ "n_procs": 1,
+ "n_cells": 5250,
+ "default_ok": true,
+ "default_error": null,
+ "default_wall_s": 34.59895922313444,
+ "default_p_solve_s": 3.61562,
+ "p_solve_share": 0.10461863425925924,
+ "asymmetric": true,
+ "smoothers": [
+  "symGaussSeidel",
+  "nonBlockingGaussSeidel",
+  "GaussSeidel"
+ ],
+ "shipped_ok": true,
+ "smoke_rel": {
+  "DIC": null,
+  "FDIC": null,
+  "symGaussSeidel": 1.0732322533894603,
+  "shipped": 0.5681542861252012
+ },
+ "slots": 9,
+ "projected_campaign_h": 0.2537257009696526,
+ "keep_functions": false,
+ "status": "campaign"
+}
